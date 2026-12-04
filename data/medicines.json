@@ -951,7 +951,7 @@
   },
   {
     "id": 65,
-    "name": "Orifen 100 mg Aceclofenac Silva Pharmaceuticals Ltd.",
+    "name": "Orifen 100 mg Aceclofenac Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "100 mg",
     "generic": "Orifen",
@@ -962,7 +962,7 @@
     "pack_details": "",
     "extra_info": [
       "Aceclofenac",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/65/orifen-100-mg-tablet",
     "has_details": true,
@@ -6222,7 +6222,7 @@
   },
   {
     "id": 545,
-    "name": "Ambosil 15 mg/5 ml Ambroxol Hydrochloride Silva Pharmaceuticals Ltd.",
+    "name": "Ambosil 15 mg/5 ml Ambroxol Hydrochloride Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "15 mg/5 ml",
     "generic": "Ambosil",
@@ -6233,7 +6233,7 @@
     "pack_details": "",
     "extra_info": [
       "Ambroxol Hydrochloride",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/545/ambosil-15-mg-syrup",
     "has_details": true,
@@ -6241,7 +6241,7 @@
   },
   {
     "id": 546,
-    "name": "Ambosil 6 mg/ml Ambroxol Hydrochloride Silva Pharmaceuticals Ltd.",
+    "name": "Ambosil 6 mg/ml Ambroxol Hydrochloride Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "6 mg/ml",
     "generic": "Ambosil",
@@ -6252,7 +6252,7 @@
     "pack_details": "",
     "extra_info": [
       "Ambroxol Hydrochloride",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/546/ambosil-6-mg-pediatric-drop",
     "has_details": true,
@@ -6563,6 +6563,25 @@
     "url": "https://medex.com.bd/brands/568/amibac-500-mg-imiv-injection",
     "has_details": true,
     "detail_path": "data/details/568.json"
+  },
+  {
+    "id": 569,
+    "name": "Amikin 100 mg/2 ml Amikacin Incepta Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "100 mg/2 ml",
+    "generic": "Amikin",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Amikacin",
+      "Incepta Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/569/amikin-100-mg-imiv-injection",
+    "has_details": false,
+    "detail_path": null
   },
   {
     "id": 570,
@@ -8202,7 +8221,7 @@
   },
   {
     "id": 709,
-    "name": "Vasopin 5 mg Amlodipine Besilate Silva Pharmaceuticals Ltd.",
+    "name": "Vasopin 5 mg Amlodipine Besilate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "5 mg",
     "generic": "Vasopin",
@@ -8213,7 +8232,7 @@
     "pack_details": "",
     "extra_info": [
       "Amlodipine Besilate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/709/vasopin-5-mg-tablet",
     "has_details": true,
@@ -9380,7 +9399,7 @@
   },
   {
     "id": 850,
-    "name": "Vasopin Plus 5 mg+50 mg Amlodipine Besilate + Atenolol Silva Pharmaceuticals Ltd.",
+    "name": "Vasopin Plus 5 mg+50 mg Amlodipine Besilate + Atenolol Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "5 mg+50 mg",
     "generic": "Vasopin Plus",
@@ -9391,7 +9410,7 @@
     "pack_details": "",
     "extra_info": [
       "Amlodipine Besilate + Atenolol",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/850/vasopin-plus-5-mg-tablet",
     "has_details": true,
@@ -11495,7 +11514,7 @@
   },
   {
     "id": 1104,
-    "name": "Atechlor 100 mg+25 mg Atenolol + Chlorthalidone Silva Pharmaceuticals Ltd.",
+    "name": "Atechlor 100 mg+25 mg Atenolol + Chlorthalidone Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "100 mg+25 mg",
     "generic": "Atechlor",
@@ -11506,7 +11525,7 @@
     "pack_details": "",
     "extra_info": [
       "Atenolol + Chlorthalidone",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/1104/atechlor-100-mg-tablet",
     "has_details": true,
@@ -11514,7 +11533,7 @@
   },
   {
     "id": 1105,
-    "name": "Atechlor 50 mg+25 mg Atenolol + Chlorthalidone Silva Pharmaceuticals Ltd.",
+    "name": "Atechlor 50 mg+25 mg Atenolol + Chlorthalidone Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "50 mg+25 mg",
     "generic": "Atechlor",
@@ -11525,7 +11544,7 @@
     "pack_details": "",
     "extra_info": [
       "Atenolol + Chlorthalidone",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/1105/atechlor-50-mg-tablet",
     "has_details": true,
@@ -11796,25 +11815,6 @@
     "url": "https://medex.com.bd/brands/1130/atorvast-10-mg-tablet",
     "has_details": true,
     "detail_path": "data/details/1130.json"
-  },
-  {
-    "id": 1133,
-    "name": "Atova 10 mg Atorvastatin Calcium Beximco Pharmaceuticals PLC.",
-    "dosage_form": "",
-    "strength": "10 mg",
-    "generic": "Atova",
-    "manufacturer": "",
-    "unit_price": null,
-    "pack_price": null,
-    "raw_price": "",
-    "pack_details": "",
-    "extra_info": [
-      "Atorvastatin Calcium",
-      "Beximco Pharmaceuticals PLC."
-    ],
-    "url": "https://medex.com.bd/brands/1133/atova-10-mg-tablet",
-    "has_details": true,
-    "detail_path": "data/details/1133.json"
   },
   {
     "id": 1134,
@@ -14066,10 +14066,10 @@
   },
   {
     "id": 1312,
-    "name": "Atropine 0.6 mg/ml Atropine Sulfate (Injection) Jayson Pharmaceutical Ltd.",
+    "name": "Atropine-Jayson 0.6 mg/ml Atropine Sulfate (Injection) Jayson Pharmaceutical Ltd.",
     "dosage_form": "",
     "strength": "0.6 mg/ml",
-    "generic": "Atropine",
+    "generic": "Atropine-Jayson",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
@@ -14079,7 +14079,7 @@
       "Atropine Sulfate (Injection)",
       "Jayson Pharmaceutical Ltd."
     ],
-    "url": "https://medex.com.bd/brands/1312/atropine-06-mg-injection",
+    "url": "https://medex.com.bd/brands/1312/atropine-jayson-06-mg-injection",
     "has_details": true,
     "detail_path": "data/details/1312.json"
   },
@@ -15852,7 +15852,7 @@
   },
   {
     "id": 1453,
-    "name": "Timem 50 mg Tiemonium Methylsulfate Silva Pharmaceuticals Ltd.",
+    "name": "Timem 50 mg Tiemonium Methylsulfate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "50 mg",
     "generic": "Timem",
@@ -15863,7 +15863,7 @@
     "pack_details": "",
     "extra_info": [
       "Tiemonium Methylsulfate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/1453/timem-50-mg-tablet",
     "has_details": true,
@@ -17638,7 +17638,7 @@
   },
   {
     "id": 1555,
-    "name": "Domsil 10 mg Domperidone Maleate Silva Pharmaceuticals Ltd.",
+    "name": "Domsil 10 mg Domperidone Maleate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "10 mg",
     "generic": "Domsil",
@@ -17649,7 +17649,7 @@
     "pack_details": "",
     "extra_info": [
       "Domperidone Maleate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/1555/domsil-10-mg-tablet",
     "has_details": true,
@@ -17657,7 +17657,7 @@
   },
   {
     "id": 1557,
-    "name": "Domsil 5 mg/5 ml Domperidone Maleate Silva Pharmaceuticals Ltd.",
+    "name": "Domsil 5 mg/5 ml Domperidone Maleate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "5 mg/5 ml",
     "generic": "Domsil",
@@ -17668,7 +17668,7 @@
     "pack_details": "",
     "extra_info": [
       "Domperidone Maleate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/1557/domsil-5-mg-oral-suspension",
     "has_details": true,
@@ -21096,7 +21096,7 @@
   },
   {
     "id": 1873,
-    "name": "Omesil 20 mg Omeprazole Silva Pharmaceuticals Ltd.",
+    "name": "Omesil 20 mg Omeprazole Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "20 mg",
     "generic": "Omesil",
@@ -21107,7 +21107,7 @@
     "pack_details": "",
     "extra_info": [
       "Omeprazole",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/1873/omesil-20-mg-ec-capsule",
     "has_details": true,
@@ -21115,7 +21115,7 @@
   },
   {
     "id": 1874,
-    "name": "Omesil Fast 40 mg/sachet Omeprazole Silva Pharmaceuticals Ltd.",
+    "name": "Omesil Fast 40 mg/sachet Omeprazole Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "40 mg/sachet",
     "generic": "Omesil Fast",
@@ -21126,7 +21126,7 @@
     "pack_details": "",
     "extra_info": [
       "Omeprazole",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/1874/omesil-fast-40-mg-oral-powder",
     "has_details": true,
@@ -26511,7 +26511,7 @@
   },
   {
     "id": 2205,
-    "name": "Pantosil 20 mg Pantoprazole Sodium Silva Pharmaceuticals Ltd.",
+    "name": "Pantosil 20 mg Pantoprazole Sodium Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "20 mg",
     "generic": "Pantosil",
@@ -26522,7 +26522,7 @@
     "pack_details": "",
     "extra_info": [
       "Pantoprazole Sodium",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/2205/pantosil-20-mg-ec-tablet",
     "has_details": true,
@@ -26530,7 +26530,7 @@
   },
   {
     "id": 2206,
-    "name": "Pantosil 40 mg Pantoprazole Sodium Silva Pharmaceuticals Ltd.",
+    "name": "Pantosil 40 mg Pantoprazole Sodium Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "40 mg",
     "generic": "Pantosil",
@@ -26541,7 +26541,7 @@
     "pack_details": "",
     "extra_info": [
       "Pantoprazole Sodium",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/2206/pantosil-40-mg-ec-tablet",
     "has_details": true,
@@ -28734,7 +28734,7 @@
   },
   {
     "id": 2348,
-    "name": "Zoxanid 500 mg Nitazoxanide Silva Pharmaceuticals Ltd.",
+    "name": "Zoxanid 500 mg Nitazoxanide Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "500 mg",
     "generic": "Zoxanid",
@@ -28745,7 +28745,7 @@
     "pack_details": "",
     "extra_info": [
       "Nitazoxanide",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/2348/zoxanid-500-mg-tablet",
     "has_details": true,
@@ -28753,7 +28753,7 @@
   },
   {
     "id": 2349,
-    "name": "Zoxanid 100 mg/5 ml Nitazoxanide Silva Pharmaceuticals Ltd.",
+    "name": "Zoxanid 100 mg/5 ml Nitazoxanide Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "100 mg/5 ml",
     "generic": "Zoxanid",
@@ -28764,7 +28764,7 @@
     "pack_details": "",
     "extra_info": [
       "Nitazoxanide",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/2349/zoxanid-100-mg-powder-for-suspension",
     "has_details": true,
@@ -29040,7 +29040,7 @@
   },
   {
     "id": 2375,
-    "name": "Actulose 3.35 gm/5 ml Lactulose Silva Pharmaceuticals Ltd.",
+    "name": "Actulose 3.35 gm/5 ml Lactulose Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "3.35 gm/5 ml",
     "generic": "Actulose",
@@ -29051,7 +29051,7 @@
     "pack_details": "",
     "extra_info": [
       "Lactulose",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/2375/actulose-335-gm-oral-solution",
     "has_details": true,
@@ -31530,7 +31530,7 @@
   },
   {
     "id": 2543,
-    "name": "Koreg 6.25 mg Carvedilol Silva Pharmaceuticals Ltd.",
+    "name": "Koreg 6.25 mg Carvedilol Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "6.25 mg",
     "generic": "Koreg",
@@ -31541,7 +31541,7 @@
     "pack_details": "",
     "extra_info": [
       "Carvedilol",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/2543/koreg-625-mg-tablet",
     "has_details": true,
@@ -31549,7 +31549,7 @@
   },
   {
     "id": 2544,
-    "name": "Koreg 12.5 mg Carvedilol Silva Pharmaceuticals Ltd.",
+    "name": "Koreg 12.5 mg Carvedilol Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "12.5 mg",
     "generic": "Koreg",
@@ -31560,7 +31560,7 @@
     "pack_details": "",
     "extra_info": [
       "Carvedilol",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/2544/koreg-125-mg-tablet",
     "has_details": true,
@@ -32080,6 +32080,25 @@
     "url": "https://medex.com.bd/brands/2586/alphapress-1-mg-tablet",
     "has_details": true,
     "detail_path": "data/details/2586.json"
+  },
+  {
+    "id": 2587,
+    "name": "Alphapress 2 mg Prazosin Hydrochloride Renata PLC.",
+    "dosage_form": "",
+    "strength": "2 mg",
+    "generic": "Alphapress",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Prazosin Hydrochloride",
+      "Renata PLC."
+    ],
+    "url": "https://medex.com.bd/brands/2587/alphapress-2-mg-tablet",
+    "has_details": false,
+    "detail_path": null
   },
   {
     "id": 2588,
@@ -32957,7 +32976,7 @@
   },
   {
     "id": 2664,
-    "name": "Ramipress 1.25 mg Ramipril Silva Pharmaceuticals Ltd.",
+    "name": "Ramipress 1.25 mg Ramipril Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "1.25 mg",
     "generic": "Ramipress",
@@ -32968,7 +32987,7 @@
     "pack_details": "",
     "extra_info": [
       "Ramipril",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/2664/ramipress-125-mg-tablet",
     "has_details": true,
@@ -32976,7 +32995,7 @@
   },
   {
     "id": 2665,
-    "name": "Ramipress 2.5 mg Ramipril Silva Pharmaceuticals Ltd.",
+    "name": "Ramipress 2.5 mg Ramipril Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "2.5 mg",
     "generic": "Ramipress",
@@ -32987,7 +33006,7 @@
     "pack_details": "",
     "extra_info": [
       "Ramipril",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/2665/ramipress-25-mg-tablet",
     "has_details": true,
@@ -32995,7 +33014,7 @@
   },
   {
     "id": 2666,
-    "name": "Ramipress 5 mg Ramipril Silva Pharmaceuticals Ltd.",
+    "name": "Ramipress 5 mg Ramipril Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "5 mg",
     "generic": "Ramipress",
@@ -33006,7 +33025,7 @@
     "pack_details": "",
     "extra_info": [
       "Ramipril",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/2666/ramipress-5-mg-tablet",
     "has_details": true,
@@ -35123,7 +35142,7 @@
   },
   {
     "id": 2804,
-    "name": "Valpress 80 mg Valsartan Silva Pharmaceuticals Ltd.",
+    "name": "Valpress 80 mg Valsartan Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "80 mg",
     "generic": "Valpress",
@@ -35134,7 +35153,7 @@
     "pack_details": "",
     "extra_info": [
       "Valsartan",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/2804/valpress-80-mg-capsule",
     "has_details": true,
@@ -35408,7 +35427,7 @@
   },
   {
     "id": 2828,
-    "name": "Trilix SR 1.5 mg Indapamide Silva Pharmaceuticals Ltd.",
+    "name": "Trilix SR 1.5 mg Indapamide Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "1.5 mg",
     "generic": "Trilix SR",
@@ -35419,7 +35438,7 @@
     "pack_details": "",
     "extra_info": [
       "Indapamide",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/2828/trilix-sr-15-mg-sr-tablet",
     "has_details": true,
@@ -41150,7 +41169,7 @@
   },
   {
     "id": 3237,
-    "name": "Lirel 75 mg Clopidogrel Bisulphate Silva Pharmaceuticals Ltd.",
+    "name": "Lirel 75 mg Clopidogrel Bisulphate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "75 mg",
     "generic": "Lirel",
@@ -41161,7 +41180,7 @@
     "pack_details": "",
     "extra_info": [
       "Clopidogrel Bisulphate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/3237/lirel-75-mg-tablet",
     "has_details": true,
@@ -41758,7 +41777,7 @@
   },
   {
     "id": 3283,
-    "name": "Lirel Plus 75 mg+75 mg Clopidogrel + Aspirin Silva Pharmaceuticals Ltd.",
+    "name": "Lirel Plus 75 mg+75 mg Clopidogrel + Aspirin Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "75 mg+75 mg",
     "generic": "Lirel Plus",
@@ -41769,7 +41788,7 @@
     "pack_details": "",
     "extra_info": [
       "Clopidogrel + Aspirin",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/3283/lirel-plus-75-mg-tablet",
     "has_details": true,
@@ -43183,7 +43202,7 @@
   },
   {
     "id": 3375,
-    "name": "Fluvas 20 mg Fluvastatin Silva Pharmaceuticals Ltd.",
+    "name": "Fluvas 20 mg Fluvastatin Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "20 mg",
     "generic": "Fluvas",
@@ -43194,7 +43213,7 @@
     "pack_details": "",
     "extra_info": [
       "Fluvastatin",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/3375/fluvas-20-mg-capsule",
     "has_details": true,
@@ -43981,7 +44000,7 @@
   },
   {
     "id": 3426,
-    "name": "Alvolex 2 mg/5 ml Salbutamol Silva Pharmaceuticals Ltd.",
+    "name": "Alvolex 2 mg/5 ml Salbutamol Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "2 mg/5 ml",
     "generic": "Alvolex",
@@ -43992,7 +44011,7 @@
     "pack_details": "",
     "extra_info": [
       "Salbutamol",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/3426/alvolex-2-mg-syrup",
     "has_details": true,
@@ -45329,7 +45348,7 @@
   },
   {
     "id": 3542,
-    "name": "Actisal 2 mg Levosalbutamol (Oral) Silva Pharmaceuticals Ltd.",
+    "name": "Actisal 2 mg Levosalbutamol (Oral) Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "2 mg",
     "generic": "Actisal",
@@ -45340,7 +45359,7 @@
     "pack_details": "",
     "extra_info": [
       "Levosalbutamol (Oral)",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/3542/actisal-2-mg-tablet",
     "has_details": true,
@@ -45348,7 +45367,7 @@
   },
   {
     "id": 3543,
-    "name": "Actisal 1 mg/5 ml Levosalbutamol (Oral) Silva Pharmaceuticals Ltd.",
+    "name": "Actisal 1 mg/5 ml Levosalbutamol (Oral) Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "1 mg/5 ml",
     "generic": "Actisal",
@@ -45359,7 +45378,7 @@
     "pack_details": "",
     "extra_info": [
       "Levosalbutamol (Oral)",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/3543/actisal-1-mg-syrup",
     "has_details": true,
@@ -46070,7 +46089,7 @@
   },
   {
     "id": 3605,
-    "name": "Aerodyl 10 mg Bambuterol Hydrochloride Silva Pharmaceuticals Ltd.",
+    "name": "Aerodyl 10 mg Bambuterol Hydrochloride Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "10 mg",
     "generic": "Aerodyl",
@@ -46081,7 +46100,7 @@
     "pack_details": "",
     "extra_info": [
       "Bambuterol Hydrochloride",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/3605/aerodyl-10-mg-tablet",
     "has_details": true,
@@ -46089,7 +46108,7 @@
   },
   {
     "id": 3606,
-    "name": "Aerodyl 20 mg Bambuterol Hydrochloride Silva Pharmaceuticals Ltd.",
+    "name": "Aerodyl 20 mg Bambuterol Hydrochloride Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "20 mg",
     "generic": "Aerodyl",
@@ -46100,7 +46119,7 @@
     "pack_details": "",
     "extra_info": [
       "Bambuterol Hydrochloride",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/3606/aerodyl-20-mg-tablet",
     "has_details": true,
@@ -46108,7 +46127,7 @@
   },
   {
     "id": 3607,
-    "name": "Aerodyl 5 mg/5 ml Bambuterol Hydrochloride Silva Pharmaceuticals Ltd.",
+    "name": "Aerodyl 5 mg/5 ml Bambuterol Hydrochloride Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "5 mg/5 ml",
     "generic": "Aerodyl",
@@ -46119,7 +46138,7 @@
     "pack_details": "",
     "extra_info": [
       "Bambuterol Hydrochloride",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/3607/aerodyl-5-mg-oral-solution",
     "has_details": true,
@@ -47200,7 +47219,7 @@
   },
   {
     "id": 3709,
-    "name": "Aerofen 1 mg Ketotifen Fumarate (Oral) Silva Pharmaceuticals Ltd.",
+    "name": "Aerofen 1 mg Ketotifen Fumarate (Oral) Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "1 mg",
     "generic": "Aerofen",
@@ -47211,7 +47230,7 @@
     "pack_details": "",
     "extra_info": [
       "Ketotifen Fumarate (Oral)",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/3709/aerofen-1-mg-tablet",
     "has_details": true,
@@ -47219,7 +47238,7 @@
   },
   {
     "id": 3710,
-    "name": "Aerofen 1 mg/5 ml Ketotifen Fumarate (Oral) Silva Pharmaceuticals Ltd.",
+    "name": "Aerofen 1 mg/5 ml Ketotifen Fumarate (Oral) Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "1 mg/5 ml",
     "generic": "Aerofen",
@@ -47230,7 +47249,7 @@
     "pack_details": "",
     "extra_info": [
       "Ketotifen Fumarate (Oral)",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/3710/aerofen-1-mg-syrup",
     "has_details": true,
@@ -52848,7 +52867,7 @@
   },
   {
     "id": 4111,
-    "name": "Sputen 4 mg/5 ml Bromhexine Hydrochloride Silva Pharmaceuticals Ltd.",
+    "name": "Sputen 4 mg/5 ml Bromhexine Hydrochloride Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "4 mg/5 ml",
     "generic": "Sputen",
@@ -52859,7 +52878,7 @@
     "pack_details": "",
     "extra_info": [
       "Bromhexine Hydrochloride",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/4111/sputen-4-mg-syrup",
     "has_details": true,
@@ -53949,7 +53968,7 @@
   },
   {
     "id": 4208,
-    "name": "Sleepon 1 mg Eszopiclone Silva Pharmaceuticals Ltd.",
+    "name": "Sleepon 1 mg Eszopiclone Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "1 mg",
     "generic": "Sleepon",
@@ -53960,7 +53979,7 @@
     "pack_details": "",
     "extra_info": [
       "Eszopiclone",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/4208/sleepon-1-mg-tablet",
     "has_details": true,
@@ -53968,7 +53987,7 @@
   },
   {
     "id": 4209,
-    "name": "Sleepon 2 mg Eszopiclone Silva Pharmaceuticals Ltd.",
+    "name": "Sleepon 2 mg Eszopiclone Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "2 mg",
     "generic": "Sleepon",
@@ -53979,7 +53998,7 @@
     "pack_details": "",
     "extra_info": [
       "Eszopiclone",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/4209/sleepon-2-mg-tablet",
     "has_details": true,
@@ -58890,7 +58909,7 @@
   },
   {
     "id": 4545,
-    "name": "Tralin 25 mg Sertraline Hydrochloride Silva Pharmaceuticals Ltd.",
+    "name": "Tralin 25 mg Sertraline Hydrochloride Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "25 mg",
     "generic": "Tralin",
@@ -58901,7 +58920,7 @@
     "pack_details": "",
     "extra_info": [
       "Sertraline Hydrochloride",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/4545/tralin-25-mg-tablet",
     "has_details": false,
@@ -58909,7 +58928,7 @@
   },
   {
     "id": 4546,
-    "name": "Tralin 50 mg Sertraline Hydrochloride Silva Pharmaceuticals Ltd.",
+    "name": "Tralin 50 mg Sertraline Hydrochloride Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "50 mg",
     "generic": "Tralin",
@@ -58920,7 +58939,7 @@
     "pack_details": "",
     "extra_info": [
       "Sertraline Hydrochloride",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/4546/tralin-50-mg-tablet",
     "has_details": false,
@@ -58928,7 +58947,7 @@
   },
   {
     "id": 4547,
-    "name": "Tralin 100 mg Sertraline Hydrochloride Silva Pharmaceuticals Ltd.",
+    "name": "Tralin 100 mg Sertraline Hydrochloride Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "100 mg",
     "generic": "Tralin",
@@ -58939,7 +58958,7 @@
     "pack_details": "",
     "extra_info": [
       "Sertraline Hydrochloride",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/4547/tralin-100-mg-tablet",
     "has_details": false,
@@ -59953,7 +59972,7 @@
   },
   {
     "id": 4629,
-    "name": "Devomit 25 mg+50 mg Meclizine + Pyridoxine Silva Pharmaceuticals Ltd.",
+    "name": "Devomit 25 mg+50 mg Meclizine + Pyridoxine Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "25 mg+50 mg",
     "generic": "Devomit",
@@ -59964,7 +59983,7 @@
     "pack_details": "",
     "extra_info": [
       "Meclizine + Pyridoxine",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/4629/devomit-25-mg-tablet",
     "has_details": false,
@@ -62442,10 +62461,10 @@
   },
   {
     "id": 4812,
-    "name": "Tegretol 2% 100 mg/5 ml Carbamazepine Nevian Lifescience PLC.",
+    "name": "Tegretol 100 mg/5 ml Carbamazepine Nevian Lifescience PLC.",
     "dosage_form": "",
     "strength": "100 mg/5 ml",
-    "generic": "Tegretol 2%",
+    "generic": "Tegretol",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
@@ -62455,7 +62474,7 @@
       "Carbamazepine",
       "Nevian Lifescience PLC."
     ],
-    "url": "https://medex.com.bd/brands/4812/tegretol-2-100-mg-oral-suspension",
+    "url": "https://medex.com.bd/brands/4812/tegretol-100-mg-oral-suspension",
     "has_details": false,
     "detail_path": null
   },
@@ -63145,7 +63164,7 @@
   },
   {
     "id": 4853,
-    "name": "Esypan 0.5 mg Clonazepam Silva Pharmaceuticals Ltd.",
+    "name": "Esypan 0.5 mg Clonazepam Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "0.5 mg",
     "generic": "Esypan",
@@ -63156,7 +63175,7 @@
     "pack_details": "",
     "extra_info": [
       "Clonazepam",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/4853/esypan-05-mg-tablet",
     "has_details": false,
@@ -63164,7 +63183,7 @@
   },
   {
     "id": 4854,
-    "name": "Esypan 2 mg Clonazepam Silva Pharmaceuticals Ltd.",
+    "name": "Esypan 2 mg Clonazepam Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "2 mg",
     "generic": "Esypan",
@@ -63175,7 +63194,7 @@
     "pack_details": "",
     "extra_info": [
       "Clonazepam",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/4854/esypan-2-mg-tablet",
     "has_details": false,
@@ -64038,7 +64057,7 @@
   },
   {
     "id": 4918,
-    "name": "Neurotin 300 mg Gabapentin Silva Pharmaceuticals Ltd.",
+    "name": "Neurotin 300 mg Gabapentin Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "300 mg",
     "generic": "Neurotin",
@@ -64049,7 +64068,7 @@
     "pack_details": "",
     "extra_info": [
       "Gabapentin",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/4918/neurotin-300-mg-tablet",
     "has_details": false,
@@ -68351,7 +68370,7 @@
   },
   {
     "id": 5236,
-    "name": "Glicasil 80 mg Gliclazide Silva Pharmaceuticals Ltd.",
+    "name": "Glicasil 80 mg Gliclazide Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "80 mg",
     "generic": "Glicasil",
@@ -68362,7 +68381,7 @@
     "pack_details": "",
     "extra_info": [
       "Gliclazide",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/5236/glicasil-80-mg-tablet",
     "has_details": false,
@@ -71714,7 +71733,7 @@
   },
   {
     "id": 5441,
-    "name": "Metlife 500 mg Metformin Hydrochloride Silva Pharmaceuticals Ltd.",
+    "name": "Metlife 500 mg Metformin Hydrochloride Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "500 mg",
     "generic": "Metlife",
@@ -71725,7 +71744,7 @@
     "pack_details": "",
     "extra_info": [
       "Metformin Hydrochloride",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/5441/metlife-500-mg-tablet",
     "has_details": false,
@@ -71733,7 +71752,7 @@
   },
   {
     "id": 5442,
-    "name": "Metlife 850 mg Metformin Hydrochloride Silva Pharmaceuticals Ltd.",
+    "name": "Metlife 850 mg Metformin Hydrochloride Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "850 mg",
     "generic": "Metlife",
@@ -71744,7 +71763,7 @@
     "pack_details": "",
     "extra_info": [
       "Metformin Hydrochloride",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/5442/metlife-850-mg-tablet",
     "has_details": false,
@@ -74165,7 +74184,7 @@
   },
   {
     "id": 5647,
-    "name": "PioMet 15 mg+500 mg Pioglitazone + Metformin Hydrochloride Silva Pharmaceuticals Ltd.",
+    "name": "PioMet 15 mg+500 mg Pioglitazone + Metformin Hydrochloride Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "15 mg+500 mg",
     "generic": "PioMet",
@@ -74176,7 +74195,7 @@
     "pack_details": "",
     "extra_info": [
       "Pioglitazone + Metformin Hydrochloride",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/5647/piomet-15-mg-tablet",
     "has_details": false,
@@ -74184,7 +74203,7 @@
   },
   {
     "id": 5648,
-    "name": "PioMet 15 mg+850 mg Pioglitazone + Metformin Hydrochloride Silva Pharmaceuticals Ltd.",
+    "name": "PioMet 15 mg+850 mg Pioglitazone + Metformin Hydrochloride Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "15 mg+850 mg",
     "generic": "PioMet",
@@ -74195,7 +74214,7 @@
     "pack_details": "",
     "extra_info": [
       "Pioglitazone + Metformin Hydrochloride",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/5648/piomet-15-mg-tablet",
     "has_details": false,
@@ -83327,7 +83346,7 @@
   },
   {
     "id": 6384,
-    "name": "Silox 250 mg Flucloxacillin Sodium Silva Pharmaceuticals Ltd.",
+    "name": "Silox 250 mg Flucloxacillin Sodium Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "250 mg",
     "generic": "Silox",
@@ -83338,7 +83357,7 @@
     "pack_details": "",
     "extra_info": [
       "Flucloxacillin Sodium",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/6384/silox-250-mg-capsule",
     "has_details": false,
@@ -83346,7 +83365,7 @@
   },
   {
     "id": 6385,
-    "name": "Silox 500 mg Flucloxacillin Sodium Silva Pharmaceuticals Ltd.",
+    "name": "Silox 500 mg Flucloxacillin Sodium Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "500 mg",
     "generic": "Silox",
@@ -83357,7 +83376,7 @@
     "pack_details": "",
     "extra_info": [
       "Flucloxacillin Sodium",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/6385/silox-500-mg-capsule",
     "has_details": false,
@@ -83365,7 +83384,7 @@
   },
   {
     "id": 6386,
-    "name": "Silox 125 mg/5 ml Flucloxacillin Sodium Silva Pharmaceuticals Ltd.",
+    "name": "Silox 125 mg/5 ml Flucloxacillin Sodium Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "125 mg/5 ml",
     "generic": "Silox",
@@ -83376,7 +83395,7 @@
     "pack_details": "",
     "extra_info": [
       "Flucloxacillin Sodium",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/6386/silox-125-mg-powder-for-suspension",
     "has_details": false,
@@ -86728,7 +86747,7 @@
   },
   {
     "id": 6638,
-    "name": "Simox 250 mg Amoxicillin Trihydrate Silva Pharmaceuticals Ltd.",
+    "name": "Simox 250 mg Amoxicillin Trihydrate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "250 mg",
     "generic": "Simox",
@@ -86739,7 +86758,7 @@
     "pack_details": "",
     "extra_info": [
       "Amoxicillin Trihydrate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/6638/simox-250-mg-capsule",
     "has_details": false,
@@ -86747,7 +86766,7 @@
   },
   {
     "id": 6639,
-    "name": "Simox 500 mg Amoxicillin Trihydrate Silva Pharmaceuticals Ltd.",
+    "name": "Simox 500 mg Amoxicillin Trihydrate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "500 mg",
     "generic": "Simox",
@@ -86758,7 +86777,7 @@
     "pack_details": "",
     "extra_info": [
       "Amoxicillin Trihydrate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/6639/simox-500-mg-capsule",
     "has_details": false,
@@ -86766,7 +86785,7 @@
   },
   {
     "id": 6640,
-    "name": "Simox 125 mg/5 ml Amoxicillin Trihydrate Silva Pharmaceuticals Ltd.",
+    "name": "Simox 125 mg/5 ml Amoxicillin Trihydrate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "125 mg/5 ml",
     "generic": "Simox",
@@ -86777,7 +86796,7 @@
     "pack_details": "",
     "extra_info": [
       "Amoxicillin Trihydrate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/6640/simox-125-mg-powder-for-suspension",
     "has_details": false,
@@ -86785,7 +86804,7 @@
   },
   {
     "id": 6641,
-    "name": "Simox DS 250 mg/5 ml Amoxicillin Trihydrate Silva Pharmaceuticals Ltd.",
+    "name": "Simox DS 250 mg/5 ml Amoxicillin Trihydrate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "250 mg/5 ml",
     "generic": "Simox DS",
@@ -86796,7 +86815,7 @@
     "pack_details": "",
     "extra_info": [
       "Amoxicillin Trihydrate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/6641/simox-ds-250-mg-powder-for-suspension",
     "has_details": false,
@@ -86804,7 +86823,7 @@
   },
   {
     "id": 6642,
-    "name": "Simox 125 mg/1.25 ml Amoxicillin Trihydrate Silva Pharmaceuticals Ltd.",
+    "name": "Simox 125 mg/1.25 ml Amoxicillin Trihydrate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "125 mg/1.25 ml",
     "generic": "Simox",
@@ -86815,7 +86834,7 @@
     "pack_details": "",
     "extra_info": [
       "Amoxicillin Trihydrate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/6642/simox-125-mg-pediatric-drop",
     "has_details": false,
@@ -88535,63 +88554,6 @@
       "Alco Pharma Ltd."
     ],
     "url": "https://medex.com.bd/brands/6808/betasef-500-mg-capsule",
-    "has_details": false,
-    "detail_path": null
-  },
-  {
-    "id": 6809,
-    "name": "Betasef 125 mg/5 ml Cephradine Alco Pharma Ltd.",
-    "dosage_form": "",
-    "strength": "125 mg/5 ml",
-    "generic": "Betasef",
-    "manufacturer": "",
-    "unit_price": null,
-    "pack_price": null,
-    "raw_price": "",
-    "pack_details": "",
-    "extra_info": [
-      "Cephradine",
-      "Alco Pharma Ltd."
-    ],
-    "url": "https://medex.com.bd/brands/6809/betasef-125-mg-powder-for-suspension",
-    "has_details": false,
-    "detail_path": null
-  },
-  {
-    "id": 6810,
-    "name": "Betasef DS 250 mg/5 ml Cephradine Alco Pharma Ltd.",
-    "dosage_form": "",
-    "strength": "250 mg/5 ml",
-    "generic": "Betasef DS",
-    "manufacturer": "",
-    "unit_price": null,
-    "pack_price": null,
-    "raw_price": "",
-    "pack_details": "",
-    "extra_info": [
-      "Cephradine",
-      "Alco Pharma Ltd."
-    ],
-    "url": "https://medex.com.bd/brands/6810/betasef-ds-250-mg-powder-for-suspension",
-    "has_details": false,
-    "detail_path": null
-  },
-  {
-    "id": 6811,
-    "name": "Betasef 125 mg/1.25 ml Cephradine Alco Pharma Ltd.",
-    "dosage_form": "",
-    "strength": "125 mg/1.25 ml",
-    "generic": "Betasef",
-    "manufacturer": "",
-    "unit_price": null,
-    "pack_price": null,
-    "raw_price": "",
-    "pack_details": "",
-    "extra_info": [
-      "Cephradine",
-      "Alco Pharma Ltd."
-    ],
-    "url": "https://medex.com.bd/brands/6811/betasef-125-mg-pediatric-drop",
     "has_details": false,
     "detail_path": null
   },
@@ -91868,7 +91830,7 @@
   },
   {
     "id": 7041,
-    "name": "Sicef 500 mg Cephradine Silva Pharmaceuticals Ltd.",
+    "name": "Sicef 500 mg Cephradine Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "500 mg",
     "generic": "Sicef",
@@ -91879,7 +91841,7 @@
     "pack_details": "",
     "extra_info": [
       "Cephradine",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/7041/sicef-500-mg-capsule",
     "has_details": false,
@@ -91887,7 +91849,7 @@
   },
   {
     "id": 7042,
-    "name": "Sicef 125 mg/5 ml Cephradine Silva Pharmaceuticals Ltd.",
+    "name": "Sicef 125 mg/5 ml Cephradine Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "125 mg/5 ml",
     "generic": "Sicef",
@@ -91898,7 +91860,7 @@
     "pack_details": "",
     "extra_info": [
       "Cephradine",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/7042/sicef-125-mg-powder-for-suspension",
     "has_details": false,
@@ -91906,7 +91868,7 @@
   },
   {
     "id": 7043,
-    "name": "Sicef DS 250 mg/5 ml Cephradine Silva Pharmaceuticals Ltd.",
+    "name": "Sicef DS 250 mg/5 ml Cephradine Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "250 mg/5 ml",
     "generic": "Sicef DS",
@@ -91917,7 +91879,7 @@
     "pack_details": "",
     "extra_info": [
       "Cephradine",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/7043/sicef-ds-250-mg-powder-for-suspension",
     "has_details": false,
@@ -91925,7 +91887,7 @@
   },
   {
     "id": 7044,
-    "name": "Sicef 125 mg/1.25 ml Cephradine Silva Pharmaceuticals Ltd.",
+    "name": "Sicef 125 mg/1.25 ml Cephradine Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "125 mg/1.25 ml",
     "generic": "Sicef",
@@ -91936,7 +91898,7 @@
     "pack_details": "",
     "extra_info": [
       "Cephradine",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/7044/sicef-125-mg-pediatric-drop",
     "has_details": false,
@@ -95561,7 +95523,7 @@
   },
   {
     "id": 7307,
-    "name": "Probac 250 mg Cefuroxime Axetil Silva Pharmaceuticals Ltd.",
+    "name": "Probac 250 mg Cefuroxime Axetil Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "250 mg",
     "generic": "Probac",
@@ -95572,7 +95534,7 @@
     "pack_details": "",
     "extra_info": [
       "Cefuroxime Axetil",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/7307/probac-250-mg-tablet",
     "has_details": false,
@@ -95580,7 +95542,7 @@
   },
   {
     "id": 7308,
-    "name": "Probac 500 mg Cefuroxime Axetil Silva Pharmaceuticals Ltd.",
+    "name": "Probac 500 mg Cefuroxime Axetil Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "500 mg",
     "generic": "Probac",
@@ -95591,7 +95553,7 @@
     "pack_details": "",
     "extra_info": [
       "Cefuroxime Axetil",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/7308/probac-500-mg-tablet",
     "has_details": false,
@@ -95599,7 +95561,7 @@
   },
   {
     "id": 7309,
-    "name": "Probac 125 mg/5 ml Cefuroxime Axetil Silva Pharmaceuticals Ltd.",
+    "name": "Probac 125 mg/5 ml Cefuroxime Axetil Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "125 mg/5 ml",
     "generic": "Probac",
@@ -95610,7 +95572,7 @@
     "pack_details": "",
     "extra_info": [
       "Cefuroxime Axetil",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/7309/probac-125-mg-powder-for-suspension",
     "has_details": false,
@@ -100828,7 +100790,7 @@
   },
   {
     "id": 7649,
-    "name": "Supraxim 200 mg Cefixime Trihydrate Silva Pharmaceuticals Ltd.",
+    "name": "Supraxim 200 mg Cefixime Trihydrate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "200 mg",
     "generic": "Supraxim",
@@ -100839,7 +100801,7 @@
     "pack_details": "",
     "extra_info": [
       "Cefixime Trihydrate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/7649/supraxim-200-mg-capsule",
     "has_details": false,
@@ -100847,7 +100809,7 @@
   },
   {
     "id": 7650,
-    "name": "Supraxim 100 mg/5 ml Cefixime Trihydrate Silva Pharmaceuticals Ltd.",
+    "name": "Supraxim 100 mg/5 ml Cefixime Trihydrate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "100 mg/5 ml",
     "generic": "Supraxim",
@@ -100858,7 +100820,7 @@
     "pack_details": "",
     "extra_info": [
       "Cefixime Trihydrate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/7650/supraxim-100-mg-powder-for-suspension",
     "has_details": false,
@@ -114167,7 +114129,7 @@
   },
   {
     "id": 8650,
-    "name": "Macrozith 250 mg Azithromycin Dihydrate Silva Pharmaceuticals Ltd.",
+    "name": "Macrozith 250 mg Azithromycin Dihydrate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "250 mg",
     "generic": "Macrozith",
@@ -114178,7 +114140,7 @@
     "pack_details": "",
     "extra_info": [
       "Azithromycin Dihydrate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/8650/macrozith-250-mg-capsule",
     "has_details": false,
@@ -114186,7 +114148,7 @@
   },
   {
     "id": 8652,
-    "name": "Macrozith 500 mg Azithromycin Dihydrate Silva Pharmaceuticals Ltd.",
+    "name": "Macrozith 500 mg Azithromycin Dihydrate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "500 mg",
     "generic": "Macrozith",
@@ -114197,7 +114159,7 @@
     "pack_details": "",
     "extra_info": [
       "Azithromycin Dihydrate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/8652/macrozith-500-mg-tablet",
     "has_details": false,
@@ -114205,7 +114167,7 @@
   },
   {
     "id": 8653,
-    "name": "Macrozith 200 mg/5 ml Azithromycin Dihydrate Silva Pharmaceuticals Ltd.",
+    "name": "Macrozith 200 mg/5 ml Azithromycin Dihydrate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "200 mg/5 ml",
     "generic": "Macrozith",
@@ -114216,7 +114178,7 @@
     "pack_details": "",
     "extra_info": [
       "Azithromycin Dihydrate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/8653/macrozith-200-mg-powder-for-suspension",
     "has_details": false,
@@ -119787,7 +119749,7 @@
   },
   {
     "id": 9055,
-    "name": "Sitrim (200 mg+40 mg)/5 ml Sulphamethoxazole + Trimethoprim Silva Pharmaceuticals Ltd.",
+    "name": "Sitrim (200 mg+40 mg)/5 ml Sulphamethoxazole + Trimethoprim Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "(200 mg+40 mg)/5 ml",
     "generic": "Sitrim",
@@ -119798,7 +119760,7 @@
     "pack_details": "",
     "extra_info": [
       "Sulphamethoxazole + Trimethoprim",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/9055/sitrim-200-mg-oral-suspension",
     "has_details": false,
@@ -121655,7 +121617,7 @@
   },
   {
     "id": 9212,
-    "name": "Cipronil 500 mg Ciprofloxacin Silva Pharmaceuticals Ltd.",
+    "name": "Cipronil 500 mg Ciprofloxacin Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "500 mg",
     "generic": "Cipronil",
@@ -121666,7 +121628,7 @@
     "pack_details": "",
     "extra_info": [
       "Ciprofloxacin",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/9212/cipronil-500-mg-tablet",
     "has_details": false,
@@ -121674,7 +121636,7 @@
   },
   {
     "id": 9213,
-    "name": "Cipronil 250 mg/5 ml Ciprofloxacin Silva Pharmaceuticals Ltd.",
+    "name": "Cipronil 250 mg/5 ml Ciprofloxacin Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "250 mg/5 ml",
     "generic": "Cipronil",
@@ -121685,7 +121647,7 @@
     "pack_details": "",
     "extra_info": [
       "Ciprofloxacin",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/9213/cipronil-250-mg-powder-for-suspension",
     "has_details": false,
@@ -125877,7 +125839,7 @@
   },
   {
     "id": 9525,
-    "name": "Tivanik 250 mg Levofloxacin Hemihydrate Silva Pharmaceuticals Ltd.",
+    "name": "Tivanik 250 mg Levofloxacin Hemihydrate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "250 mg",
     "generic": "Tivanik",
@@ -125888,7 +125850,7 @@
     "pack_details": "",
     "extra_info": [
       "Levofloxacin Hemihydrate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/9525/tivanik-250-mg-tablet",
     "has_details": false,
@@ -125896,7 +125858,7 @@
   },
   {
     "id": 9526,
-    "name": "Tivanik 500 mg Levofloxacin Hemihydrate Silva Pharmaceuticals Ltd.",
+    "name": "Tivanik 500 mg Levofloxacin Hemihydrate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "500 mg",
     "generic": "Tivanik",
@@ -125907,7 +125869,7 @@
     "pack_details": "",
     "extra_info": [
       "Levofloxacin Hemihydrate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/9526/tivanik-500-mg-tablet",
     "has_details": false,
@@ -129625,7 +129587,7 @@
   },
   {
     "id": 9819,
-    "name": "Anfasil 50 mg Fluconazole Silva Pharmaceuticals Ltd.",
+    "name": "Anfasil 50 mg Fluconazole Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "50 mg",
     "generic": "Anfasil",
@@ -129636,7 +129598,7 @@
     "pack_details": "",
     "extra_info": [
       "Fluconazole",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/9819/anfasil-50-mg-tablet",
     "has_details": false,
@@ -129644,7 +129606,7 @@
   },
   {
     "id": 9820,
-    "name": "Anfasil 150 mg Fluconazole Silva Pharmaceuticals Ltd.",
+    "name": "Anfasil 150 mg Fluconazole Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "150 mg",
     "generic": "Anfasil",
@@ -129655,7 +129617,7 @@
     "pack_details": "",
     "extra_info": [
       "Fluconazole",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/9820/anfasil-150-mg-tablet",
     "has_details": false,
@@ -129663,7 +129625,7 @@
   },
   {
     "id": 9821,
-    "name": "Anfasil 50 mg/5 ml Fluconazole Silva Pharmaceuticals Ltd.",
+    "name": "Anfasil 50 mg/5 ml Fluconazole Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "50 mg/5 ml",
     "generic": "Anfasil",
@@ -129674,7 +129636,7 @@
     "pack_details": "",
     "extra_info": [
       "Fluconazole",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/9821/anfasil-50-mg-powder-for-suspension",
     "has_details": false,
@@ -135023,7 +134985,7 @@
   },
   {
     "id": 10160,
-    "name": "Metrosil 400 mg Metronidazole Silva Pharmaceuticals Ltd.",
+    "name": "Metrosil 400 mg Metronidazole Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "400 mg",
     "generic": "Metrosil",
@@ -135034,7 +134996,7 @@
     "pack_details": "",
     "extra_info": [
       "Metronidazole",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/10160/metrosil-400-mg-tablet",
     "has_details": false,
@@ -135042,7 +135004,7 @@
   },
   {
     "id": 10161,
-    "name": "Metrosil 200 mg/5 ml Metronidazole Silva Pharmaceuticals Ltd.",
+    "name": "Metrosil 200 mg/5 ml Metronidazole Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "200 mg/5 ml",
     "generic": "Metrosil",
@@ -135053,7 +135015,7 @@
     "pack_details": "",
     "extra_info": [
       "Metronidazole",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/10161/metrosil-200-mg-oral-suspension",
     "has_details": false,
@@ -140155,7 +140117,7 @@
   },
   {
     "id": 10581,
-    "name": "Duet 500 mg+65 mg Paracetamol + Caffeine Silva Pharmaceuticals Ltd.",
+    "name": "Duet 500 mg+65 mg Paracetamol + Caffeine Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "500 mg+65 mg",
     "generic": "Duet",
@@ -140166,7 +140128,7 @@
     "pack_details": "",
     "extra_info": [
       "Paracetamol + Caffeine",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/10581/duet-500-mg-tablet",
     "has_details": false,
@@ -144107,7 +144069,7 @@
   },
   {
     "id": 10910,
-    "name": "Serifen 300 mg Dexibuprofen Silva Pharmaceuticals Ltd.",
+    "name": "Serifen 300 mg Dexibuprofen Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "300 mg",
     "generic": "Serifen",
@@ -144118,7 +144080,7 @@
     "pack_details": "",
     "extra_info": [
       "Dexibuprofen",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/10910/serifen-300-mg-tablet",
     "has_details": false,
@@ -144126,7 +144088,7 @@
   },
   {
     "id": 10911,
-    "name": "Serifen 400 mg Dexibuprofen Silva Pharmaceuticals Ltd.",
+    "name": "Serifen 400 mg Dexibuprofen Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "400 mg",
     "generic": "Serifen",
@@ -144137,7 +144099,7 @@
     "pack_details": "",
     "extra_info": [
       "Dexibuprofen",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/10911/serifen-400-mg-tablet",
     "has_details": false,
@@ -146508,7 +146470,7 @@
   },
   {
     "id": 11083,
-    "name": "Sifen TR 100 mg Diclofenac Sodium Silva Pharmaceuticals Ltd.",
+    "name": "Sifen TR 100 mg Diclofenac Sodium Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "100 mg",
     "generic": "Sifen TR",
@@ -146519,7 +146481,7 @@
     "pack_details": "",
     "extra_info": [
       "Diclofenac Sodium",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/11083/sifen-tr-100-mg-tr-capsule",
     "has_details": false,
@@ -149463,7 +149425,7 @@
   },
   {
     "id": 11293,
-    "name": "Siflam 400 mg Ibuprofen (Oral) Silva Pharmaceuticals Ltd.",
+    "name": "Siflam 400 mg Ibuprofen (Oral) Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "400 mg",
     "generic": "Siflam",
@@ -149474,7 +149436,7 @@
     "pack_details": "",
     "extra_info": [
       "Ibuprofen (Oral)",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/11293/siflam-400-mg-tablet",
     "has_details": false,
@@ -157983,7 +157945,7 @@
   },
   {
     "id": 11931,
-    "name": "Cesil 10 mg Cetirizine Hydrochloride Silva Pharmaceuticals Ltd.",
+    "name": "Cesil 10 mg Cetirizine Hydrochloride Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "10 mg",
     "generic": "Cesil",
@@ -157994,7 +157956,7 @@
     "pack_details": "",
     "extra_info": [
       "Cetirizine Hydrochloride",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/11931/cesil-10-mg-tablet",
     "has_details": false,
@@ -158002,7 +157964,7 @@
   },
   {
     "id": 11932,
-    "name": "Cesil 5 mg/5 ml Cetirizine Hydrochloride Silva Pharmaceuticals Ltd.",
+    "name": "Cesil 5 mg/5 ml Cetirizine Hydrochloride Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "5 mg/5 ml",
     "generic": "Cesil",
@@ -158013,7 +157975,7 @@
     "pack_details": "",
     "extra_info": [
       "Cetirizine Hydrochloride",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/11932/cesil-5-mg-syrup",
     "has_details": false,
@@ -159296,29 +159258,16 @@
     "id": 12005,
     "name": "Zyrtec 10 mg Cetirizine Hydrochloride Desh Pharmaceuticals Ltd.",
     "dosage_form": "",
-    "strength": "100 mg/5 ml",
-    "generic": "Zyrolin",
+    "strength": "10 mg",
+    "generic": "Zyrtec",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
     "raw_price": "",
     "pack_details": "",
     "extra_info": [
-      "Linezolid",
-      "Popular Pharmaceuticals PLC.",
-      "Zyrtec",
-      "10 mg",
       "Cetirizine Hydrochloride",
-      "Desh Pharmaceuticals Ltd.",
-      "Zyterone",
-      "250 mg",
-      "Abiraterone Acetate",
-      "Healthcare Pharmaceuticals Ltd.",
-      "Zytiga",
-      "UniMed UniHealth Pharmaceuticals Ltd.",
-      "Zytix",
-      "Beacon Pharmaceuticals PLC.",
-      "500 mg"
+      "Desh Pharmaceuticals Ltd."
     ],
     "url": "https://medex.com.bd/brands/12005/zyrtec-10-mg-tablet",
     "has_details": false,
@@ -171212,7 +171161,7 @@
   },
   {
     "id": 12832,
-    "name": "Safetisol 0.5%+70% Chlorhexidine Gluconate + Isopropyl alcohol Silva Pharmaceuticals Ltd.",
+    "name": "Safetisol 0.5%+70% Chlorhexidine Gluconate + Isopropyl alcohol Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "",
     "generic": "Safetisol",
@@ -171224,7 +171173,7 @@
     "extra_info": [
       "0.5%+70%",
       "Chlorhexidine Gluconate + Isopropyl alcohol",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/12832/safetisol-05-70-hand-rub",
     "has_details": false,
@@ -175837,7 +175786,7 @@
   },
   {
     "id": 13254,
-    "name": "Famina Iron + Folic Acid + Vitamin B Complex + Vitamine C + Zinc Sulfate Silva Pharmaceuticals Ltd.",
+    "name": "Famina Iron + Folic Acid + Vitamin B Complex + Vitamine C + Zinc Sulfate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "",
     "generic": "Famina",
@@ -175848,7 +175797,7 @@
     "pack_details": "",
     "extra_info": [
       "Iron + Folic Acid + Vitamin B Complex + Vitamine C + Zinc Sulfate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/13254/famina-capsule",
     "has_details": false,
@@ -176198,7 +176147,7 @@
   },
   {
     "id": 13287,
-    "name": "Feosil-Z 150 mg+0.5 mg+61.8 mg Ferrous Sulfate + Folic Acid + Zinc Sulfate Silva Pharmaceuticals Ltd.",
+    "name": "Feosil-Z 150 mg+0.5 mg+61.8 mg Ferrous Sulfate + Folic Acid + Zinc Sulfate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "150 mg+0.5 mg+61.8 mg",
     "generic": "Feosil-Z",
@@ -176209,7 +176158,7 @@
     "pack_details": "",
     "extra_info": [
       "Ferrous Sulfate + Folic Acid + Zinc Sulfate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/13287/feosil-z-150-mg-tr-capsule",
     "has_details": false,
@@ -176882,7 +176831,7 @@
   },
   {
     "id": 13350,
-    "name": "Prenatal 50 mg+0.50 mg+61.80 mg Carbonyl Iron + Folic Acid + Zinc Sulfate Silva Pharmaceuticals Ltd.",
+    "name": "Prenatal 50 mg+0.50 mg+61.80 mg Carbonyl Iron + Folic Acid + Zinc Sulfate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "50 mg+0.50 mg+61.80 mg",
     "generic": "Prenatal",
@@ -176893,7 +176842,7 @@
     "pack_details": "",
     "extra_info": [
       "Carbonyl Iron + Folic Acid + Zinc Sulfate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/13350/prenatal-50-mg-tr-capsule",
     "has_details": false,
@@ -177433,7 +177382,7 @@
   },
   {
     "id": 13386,
-    "name": "Xinoplex I Iron Polymaltose Complex + Vitamin B Complex + Zinc Silva Pharmaceuticals Ltd.",
+    "name": "Xinoplex I Iron Polymaltose Complex + Vitamin B Complex + Zinc Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "",
     "generic": "Xinoplex I",
@@ -177444,7 +177393,7 @@
     "pack_details": "",
     "extra_info": [
       "Iron Polymaltose Complex + Vitamin B Complex + Zinc",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/13386/xinoplex-i-syrup",
     "has_details": false,
@@ -177718,7 +177667,7 @@
   },
   {
     "id": 13411,
-    "name": "Famina Z Carbonyl Iron + Folic Acid + Zinc Sulfate + Vitamin B Complex + Vitamin C Silva Pharmaceuticals Ltd.",
+    "name": "Famina Z Carbonyl Iron + Folic Acid + Zinc Sulfate + Vitamin B Complex + Vitamin C Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "",
     "generic": "Famina Z",
@@ -177729,7 +177678,7 @@
     "pack_details": "",
     "extra_info": [
       "Carbonyl Iron + Folic Acid + Zinc Sulfate + Vitamin B Complex + Vitamin C",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/13411/famina-z-capsule",
     "has_details": false,
@@ -179427,7 +179376,7 @@
   },
   {
     "id": 13540,
-    "name": "Codlivit Multivitamin + Cod Liver Oil Silva Pharmaceuticals Ltd.",
+    "name": "Codlivit Multivitamin + Cod Liver Oil Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "",
     "generic": "Codlivit",
@@ -179438,7 +179387,7 @@
     "pack_details": "",
     "extra_info": [
       "Multivitamin + Cod Liver Oil",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/13540/codlivit-syrup",
     "has_details": false,
@@ -181479,7 +181428,7 @@
   },
   {
     "id": 13671,
-    "name": "Neurex-B 100 mg+200 mg+200 mcg Vitamin B1, B6 & B12 Silva Pharmaceuticals Ltd.",
+    "name": "Neurex-B 100 mg+200 mg+200 mcg Vitamin B1, B6 & B12 Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "100 mg+200 mg+200 mcg",
     "generic": "Neurex-B",
@@ -181490,7 +181439,7 @@
     "pack_details": "",
     "extra_info": [
       "Vitamin B1, B6 & B12",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/13671/neurex-b-100-mg-tablet",
     "has_details": false,
@@ -184368,7 +184317,7 @@
   },
   {
     "id": 13858,
-    "name": "Vitasil B (5 mg+2 mg+2 mg+20 mg)/5 ml Vitamin B complex Silva Pharmaceuticals Ltd.",
+    "name": "Vitasil B (5 mg+2 mg+2 mg+20 mg)/5 ml Vitamin B complex Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "(5 mg+2 mg+2 mg+20 mg)/5 ml",
     "generic": "Vitasil B",
@@ -184379,7 +184328,7 @@
     "pack_details": "",
     "extra_info": [
       "Vitamin B complex",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/13858/vitasil-b-5-mg-syrup",
     "has_details": false,
@@ -186705,7 +186654,7 @@
   },
   {
     "id": 14103,
-    "name": "Multi Gold Multivitamin & Multimineral [A-Z gold preparation] Silva Pharmaceuticals Ltd.",
+    "name": "Multi Gold Multivitamin & Multimineral [A-Z gold preparation] Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "",
     "generic": "Multi Gold",
@@ -186716,7 +186665,7 @@
     "pack_details": "",
     "extra_info": [
       "Multivitamin & Multimineral [A-Z gold preparation]",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/14103/multi-gold-tablet",
     "has_details": false,
@@ -187788,7 +187737,7 @@
   },
   {
     "id": 14174,
-    "name": "Multitonic Multivitamin & Multimineral [A-Z syrup preparation] Silva Pharmaceuticals Ltd.",
+    "name": "Multitonic Multivitamin & Multimineral [A-Z syrup preparation] Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "",
     "generic": "Multitonic",
@@ -187799,7 +187748,7 @@
     "pack_details": "",
     "extra_info": [
       "Multivitamin & Multimineral [A-Z syrup preparation]",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/14174/multitonic-syrup",
     "has_details": false,
@@ -188681,7 +188630,7 @@
   },
   {
     "id": 14238,
-    "name": "Vitasil M Multivitamin & Multimineral Silva Pharmaceuticals Ltd.",
+    "name": "Vitasil M Multivitamin & Multimineral Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "",
     "generic": "Vitasil M",
@@ -188692,7 +188641,7 @@
     "pack_details": "",
     "extra_info": [
       "Multivitamin & Multimineral",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/14238/vitasil-m-tablet",
     "has_details": false,
@@ -189365,7 +189314,7 @@
   },
   {
     "id": 14296,
-    "name": "Calsil 500 mg Calcium Carbonate Silva Pharmaceuticals Ltd.",
+    "name": "Calsil 500 mg Calcium Carbonate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "500 mg",
     "generic": "Calsil",
@@ -189376,7 +189325,7 @@
     "pack_details": "",
     "extra_info": [
       "Calcium Carbonate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/14296/calsil-500-mg-tablet",
     "has_details": false,
@@ -191322,7 +191271,7 @@
   },
   {
     "id": 14432,
-    "name": "Calsil Plus 500 mg+200 IU Conventional Calcium + Vitamin D3 Silva Pharmaceuticals Ltd.",
+    "name": "Calsil Plus 500 mg+200 IU Conventional Calcium + Vitamin D3 Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "500 mg+200 IU",
     "generic": "Calsil Plus",
@@ -191333,7 +191282,7 @@
     "pack_details": "",
     "extra_info": [
       "Conventional Calcium + Vitamin D3",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/14432/calsil-plus-500-mg-tablet",
     "has_details": false,
@@ -192500,7 +192449,7 @@
   },
   {
     "id": 14523,
-    "name": "Calsil M Calcium + Vitamin D3 + Multimineral Silva Pharmaceuticals Ltd.",
+    "name": "Calsil M Calcium + Vitamin D3 + Multimineral Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "",
     "generic": "Calsil M",
@@ -192511,7 +192460,7 @@
     "pack_details": "",
     "extra_info": [
       "Calcium + Vitamin D3 + Multimineral",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/14523/calsil-m-tablet",
     "has_details": false,
@@ -194248,7 +194197,7 @@
   },
   {
     "id": 14641,
-    "name": "Z-sil 10 mg/5 ml Zinc Sulfate Monohydrate Silva Pharmaceuticals Ltd.",
+    "name": "Z-sil 10 mg/5 ml Zinc Sulfate Monohydrate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "10 mg/5 ml",
     "generic": "Z-sil",
@@ -194259,7 +194208,7 @@
     "pack_details": "",
     "extra_info": [
       "Zinc Sulfate Monohydrate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/14641/z-sil-10-mg-syrup",
     "has_details": false,
@@ -195084,7 +195033,7 @@
   },
   {
     "id": 14703,
-    "name": "Xinoplex Vitamin B Complex + Zinc Silva Pharmaceuticals Ltd.",
+    "name": "Xinoplex Vitamin B Complex + Zinc Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "",
     "generic": "Xinoplex",
@@ -195095,7 +195044,7 @@
     "pack_details": "",
     "extra_info": [
       "Vitamin B Complex + Zinc",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/14703/xinoplex-syrup",
     "has_details": false,
@@ -195369,7 +195318,7 @@
   },
   {
     "id": 14722,
-    "name": "Alvital Super antioxidant [vitamins & minerals] Silva Pharmaceuticals Ltd.",
+    "name": "Alvital Super antioxidant [vitamins & minerals] Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "",
     "generic": "Alvital",
@@ -195380,7 +195329,7 @@
     "pack_details": "",
     "extra_info": [
       "Super antioxidant [vitamins & minerals]",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/14722/alvital-tablet",
     "has_details": false,
@@ -198563,7 +198512,7 @@
   },
   {
     "id": 14973,
-    "name": "Cartil 250 mg+200 mg Glucosamine Sulfate + Chondroitin Silva Pharmaceuticals Ltd.",
+    "name": "Cartil 250 mg+200 mg Glucosamine Sulfate + Chondroitin Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "250 mg+200 mg",
     "generic": "Cartil",
@@ -198574,7 +198523,7 @@
     "pack_details": "",
     "extra_info": [
       "Glucosamine Sulfate + Chondroitin",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/14973/cartil-250-mg-tablet",
     "has_details": false,
@@ -203779,7 +203728,7 @@
   },
   {
     "id": 15400,
-    "name": "Torolac 10 mg Ketorolac Tromethamine Silva Pharmaceuticals Ltd.",
+    "name": "Torolac 10 mg Ketorolac Tromethamine Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "10 mg",
     "generic": "Torolac",
@@ -203790,7 +203739,7 @@
     "pack_details": "",
     "extra_info": [
       "Ketorolac Tromethamine",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/15400/torolac-10-mg-tablet",
     "has_details": false,
@@ -222980,7 +222929,7 @@
   },
   {
     "id": 17054,
-    "name": "Sitrim 400 mg+80 mg Sulphamethoxazole + Trimethoprim Silva Pharmaceuticals Ltd.",
+    "name": "Sitrim 400 mg+80 mg Sulphamethoxazole + Trimethoprim Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "400 mg+80 mg",
     "generic": "Sitrim",
@@ -222991,7 +222940,7 @@
     "pack_details": "",
     "extra_info": [
       "Sulphamethoxazole + Trimethoprim",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/17054/sitrim-400-mg-tablet",
     "has_details": false,
@@ -225224,29 +225173,16 @@
     "id": 17270,
     "name": "Zytix 250 mg Abiraterone Acetate Beacon Pharmaceuticals PLC.",
     "dosage_form": "",
-    "strength": "100 mg/5 ml",
-    "generic": "Zyrolin",
+    "strength": "250 mg",
+    "generic": "Zytix",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
     "raw_price": "",
     "pack_details": "",
     "extra_info": [
-      "Linezolid",
-      "Popular Pharmaceuticals PLC.",
-      "Zyrtec",
-      "10 mg",
-      "Cetirizine Hydrochloride",
-      "Desh Pharmaceuticals Ltd.",
-      "Zyterone",
-      "250 mg",
       "Abiraterone Acetate",
-      "Healthcare Pharmaceuticals Ltd.",
-      "Zytiga",
-      "UniMed UniHealth Pharmaceuticals Ltd.",
-      "Zytix",
-      "Beacon Pharmaceuticals PLC.",
-      "500 mg"
+      "Beacon Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/17270/zytix-250-mg-tablet",
     "has_details": false,
@@ -232764,10 +232700,10 @@
   },
   {
     "id": 18758,
-    "name": "Cephoral 25 mg/ml Cefixime Trihydrate Labaid Pharma Ltd.",
+    "name": "Cephoral PD 25 mg/ml Cefixime Trihydrate Labaid Pharma Ltd.",
     "dosage_form": "",
     "strength": "25 mg/ml",
-    "generic": "Cephoral",
+    "generic": "Cephoral PD",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
@@ -232777,7 +232713,7 @@
       "Cefixime Trihydrate",
       "Labaid Pharma Ltd."
     ],
-    "url": "https://medex.com.bd/brands/18758/cephoral-25-mg-pediatric-drop",
+    "url": "https://medex.com.bd/brands/18758/cephoral-pd-25-mg-pediatric-drop",
     "has_details": false,
     "detail_path": null
   },
@@ -252300,7 +252236,7 @@
   },
   {
     "id": 22643,
-    "name": "Silmon 10 mg Montelukast Sodium Silva Pharmaceuticals Ltd.",
+    "name": "Silmon 10 mg Montelukast Sodium Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "10 mg",
     "generic": "Silmon",
@@ -252311,7 +252247,7 @@
     "pack_details": "",
     "extra_info": [
       "Montelukast Sodium",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/22643/silmon-10-mg-tablet",
     "has_details": false,
@@ -263667,10 +263603,10 @@
   },
   {
     "id": 24538,
-    "name": "Sitadus-M 50 mg+1000 mg Sitagliptin + Metformin Hydrochloride Opsonin Pharma Ltd.",
+    "name": "Sitadus-M ER 50 mg+1000 mg Sitagliptin + Metformin Hydrochloride Opsonin Pharma Ltd.",
     "dosage_form": "",
     "strength": "50 mg+1000 mg",
-    "generic": "Sitadus-M",
+    "generic": "Sitadus-M ER",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
@@ -263680,16 +263616,16 @@
       "Sitagliptin + Metformin Hydrochloride",
       "Opsonin Pharma Ltd."
     ],
-    "url": "https://medex.com.bd/brands/24538/sitadus-m-50-mg-xr-tablet",
+    "url": "https://medex.com.bd/brands/24538/sitadus-m-er-50-mg-xr-tablet",
     "has_details": false,
     "detail_path": null
   },
   {
     "id": 24539,
-    "name": "Sitadus-M 50 mg+500 mg Sitagliptin + Metformin Hydrochloride Opsonin Pharma Ltd.",
+    "name": "Sitadus-M ER 50 mg+500 mg Sitagliptin + Metformin Hydrochloride Opsonin Pharma Ltd.",
     "dosage_form": "",
     "strength": "50 mg+500 mg",
-    "generic": "Sitadus-M",
+    "generic": "Sitadus-M ER",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
@@ -263699,7 +263635,7 @@
       "Sitagliptin + Metformin Hydrochloride",
       "Opsonin Pharma Ltd."
     ],
-    "url": "https://medex.com.bd/brands/24539/sitadus-m-50-mg-xr-tablet",
+    "url": "https://medex.com.bd/brands/24539/sitadus-m-er-50-mg-xr-tablet",
     "has_details": false,
     "detail_path": null
   },
@@ -266800,10 +266736,10 @@
   },
   {
     "id": 25003,
-    "name": "Dilriva 18 mcg Tiotropium UniMed UniHealth Pharmaceuticals Ltd.",
+    "name": "Dilriva UniCap 18 mcg Tiotropium UniMed UniHealth Pharmaceuticals Ltd.",
     "dosage_form": "",
     "strength": "18 mcg",
-    "generic": "Dilriva",
+    "generic": "Dilriva UniCap",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
@@ -266813,7 +266749,7 @@
       "Tiotropium",
       "UniMed UniHealth Pharmaceuticals Ltd."
     ],
-    "url": "https://medex.com.bd/brands/25003/dilriva-18-mcg-inhalation-capsule",
+    "url": "https://medex.com.bd/brands/25003/dilriva-unicap-18-mcg-inhalation-capsule",
     "has_details": false,
     "detail_path": null
   },
@@ -294816,7 +294752,7 @@
   },
   {
     "id": 27398,
-    "name": "Cipronil 750 mg Ciprofloxacin Silva Pharmaceuticals Ltd.",
+    "name": "Cipronil 750 mg Ciprofloxacin Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "750 mg",
     "generic": "Cipronil",
@@ -294827,7 +294763,7 @@
     "pack_details": "",
     "extra_info": [
       "Ciprofloxacin",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/27398/cipronil-750-mg-tablet",
     "has_details": false,
@@ -294835,7 +294771,7 @@
   },
   {
     "id": 27399,
-    "name": "Esosil 20 mg Esomeprazole Silva Pharmaceuticals Ltd.",
+    "name": "Esosil 20 mg Esomeprazole Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "20 mg",
     "generic": "Esosil",
@@ -294846,7 +294782,7 @@
     "pack_details": "",
     "extra_info": [
       "Esomeprazole",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/27399/esosil-20-mg-ec-capsule",
     "has_details": false,
@@ -296512,25 +296448,6 @@
       "Square Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/27501/cozycol-800-mg-dr-tablet",
-    "has_details": false,
-    "detail_path": null
-  },
-  {
-    "id": 27502,
-    "name": "D-Balance 50000 IU Cholecalciferol [Vitamin D3] Square Pharmaceuticals PLC.",
-    "dosage_form": "",
-    "strength": "50000 IU",
-    "generic": "D-Balance",
-    "manufacturer": "",
-    "unit_price": null,
-    "pack_price": null,
-    "raw_price": "",
-    "pack_details": "",
-    "extra_info": [
-      "Cholecalciferol [Vitamin D3]",
-      "Square Pharmaceuticals PLC."
-    ],
-    "url": "https://medex.com.bd/brands/27502/d-balance-50000-iu-capsule",
     "has_details": false,
     "detail_path": null
   },
@@ -308856,29 +308773,16 @@
     "id": 28309,
     "name": "Zytiga 250 mg Abiraterone Acetate UniMed UniHealth Pharmaceuticals Ltd.",
     "dosage_form": "",
-    "strength": "100 mg/5 ml",
-    "generic": "Zyrolin",
+    "strength": "250 mg",
+    "generic": "Zytiga",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
     "raw_price": "",
     "pack_details": "",
     "extra_info": [
-      "Linezolid",
-      "Popular Pharmaceuticals PLC.",
-      "Zyrtec",
-      "10 mg",
-      "Cetirizine Hydrochloride",
-      "Desh Pharmaceuticals Ltd.",
-      "Zyterone",
-      "250 mg",
       "Abiraterone Acetate",
-      "Healthcare Pharmaceuticals Ltd.",
-      "Zytiga",
-      "UniMed UniHealth Pharmaceuticals Ltd.",
-      "Zytix",
-      "Beacon Pharmaceuticals PLC.",
-      "500 mg"
+      "UniMed UniHealth Pharmaceuticals Ltd."
     ],
     "url": "https://medex.com.bd/brands/28309/zytiga-250-mg-tablet",
     "has_details": false,
@@ -319459,25 +319363,6 @@
     "detail_path": null
   },
   {
-    "id": 28966,
-    "name": "Minocin 50 mg Minocycline Hydrochloride UniMed UniHealth Pharmaceuticals Ltd.",
-    "dosage_form": "",
-    "strength": "50 mg",
-    "generic": "Minocin",
-    "manufacturer": "",
-    "unit_price": null,
-    "pack_price": null,
-    "raw_price": "",
-    "pack_details": "",
-    "extra_info": [
-      "Minocycline Hydrochloride",
-      "UniMed UniHealth Pharmaceuticals Ltd."
-    ],
-    "url": "https://medex.com.bd/brands/28966/minocin-50-mg-capsule",
-    "has_details": false,
-    "detail_path": null
-  },
-  {
     "id": 28967,
     "name": "Opti Fusion 0.1%+0.5% Sodium Hyaluronate + Carboxymethylcellulose Sodium Aristopharma Ltd.",
     "dosage_form": "",
@@ -322795,7 +322680,7 @@
   },
   {
     "id": 29175,
-    "name": "Sifena 120 mg Fexofenadine Hydrochloride Silva Pharmaceuticals Ltd.",
+    "name": "Sifena 120 mg Fexofenadine Hydrochloride Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "120 mg",
     "generic": "Sifena",
@@ -322806,7 +322691,7 @@
     "pack_details": "",
     "extra_info": [
       "Fexofenadine Hydrochloride",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/29175/sifena-120-mg-tablet",
     "has_details": false,
@@ -332953,10 +332838,10 @@
   },
   {
     "id": 29890,
-    "name": "Zerocal 12 mg/sachet Sucralose Square Pharmaceuticals PLC.",
+    "name": "Zerocal Classic 12 mg/sachet Sucralose Square Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "12 mg/sachet",
-    "generic": "Zerocal",
+    "generic": "Zerocal Classic",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
@@ -332966,7 +332851,7 @@
       "Sucralose",
       "Square Pharmaceuticals PLC."
     ],
-    "url": "https://medex.com.bd/brands/29890/zerocal-12-mg-oral-powder",
+    "url": "https://medex.com.bd/brands/29890/zerocal-classic-12-mg-oral-powder",
     "has_details": false,
     "detail_path": null
   },
@@ -343118,7 +343003,7 @@
   },
   {
     "id": 30563,
-    "name": "Vasopin 10 mg Amlodipine Besilate Silva Pharmaceuticals Ltd.",
+    "name": "Vasopin 10 mg Amlodipine Besilate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "10 mg",
     "generic": "Vasopin",
@@ -343129,7 +343014,7 @@
     "pack_details": "",
     "extra_info": [
       "Amlodipine Besilate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/30563/vasopin-10-mg-tablet",
     "has_details": false,
@@ -344156,7 +344041,7 @@
   },
   {
     "id": 30653,
-    "name": "Prentox 6 mg+200 mg+50 mg Beta carotene + Vitamin C + Vitamin E Silva Pharmaceuticals Ltd.",
+    "name": "Prentox 6 mg+200 mg+50 mg Beta carotene + Vitamin C + Vitamin E Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "6 mg+200 mg+50 mg",
     "generic": "Prentox",
@@ -344167,7 +344052,7 @@
     "pack_details": "",
     "extra_info": [
       "Beta carotene + Vitamin C + Vitamin E",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/30653/prentox-6-mg-tablet",
     "has_details": false,
@@ -345249,7 +345134,7 @@
   },
   {
     "id": 30727,
-    "name": "Koreg 25 mg Carvedilol Silva Pharmaceuticals Ltd.",
+    "name": "Koreg 25 mg Carvedilol Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "25 mg",
     "generic": "Koreg",
@@ -345260,7 +345145,7 @@
     "pack_details": "",
     "extra_info": [
       "Carvedilol",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/30727/koreg-25-mg-tablet",
     "has_details": false,
@@ -351834,7 +351719,7 @@
   },
   {
     "id": 31148,
-    "name": "Itranox 100 mg Itraconazole Silva Pharmaceuticals Ltd.",
+    "name": "Itranox 100 mg Itraconazole Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "100 mg",
     "generic": "Itranox",
@@ -351845,7 +351730,7 @@
     "pack_details": "",
     "extra_info": [
       "Itraconazole",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/31148/itranox-100-mg-capsule",
     "has_details": false,
@@ -359295,7 +359180,7 @@
   },
   {
     "id": 31830,
-    "name": "Probac Plus 500 mg+125 mg Cefuroxime Axetil + Clavulanic Acid Silva Pharmaceuticals Ltd.",
+    "name": "Probac Plus 500 mg+125 mg Cefuroxime Axetil + Clavulanic Acid Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "500 mg+125 mg",
     "generic": "Probac Plus",
@@ -359306,7 +359191,7 @@
     "pack_details": "",
     "extra_info": [
       "Cefuroxime Axetil + Clavulanic Acid",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/31830/probac-plus-500-mg-tablet",
     "has_details": false,
@@ -363411,7 +363296,7 @@
   },
   {
     "id": 32178,
-    "name": "Probac Plus 250 mg+62.5 mg Cefuroxime Axetil + Clavulanic Acid Silva Pharmaceuticals Ltd.",
+    "name": "Probac Plus 250 mg+62.5 mg Cefuroxime Axetil + Clavulanic Acid Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "250 mg+62.5 mg",
     "generic": "Probac Plus",
@@ -363422,7 +363307,7 @@
     "pack_details": "",
     "extra_info": [
       "Cefuroxime Axetil + Clavulanic Acid",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/32178/probac-plus-250-mg-tablet",
     "has_details": false,
@@ -364763,10 +364648,10 @@
   },
   {
     "id": 32272,
-    "name": "Mirader 25 mg Mirabegron Square Pharmaceuticals PLC.",
+    "name": "Mirader ER 25 mg Mirabegron Square Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "25 mg",
-    "generic": "Mirader",
+    "generic": "Mirader ER",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
@@ -364776,7 +364661,7 @@
       "Mirabegron",
       "Square Pharmaceuticals PLC."
     ],
-    "url": "https://medex.com.bd/brands/32272/mirader-25-mg-xr-tablet",
+    "url": "https://medex.com.bd/brands/32272/mirader-er-25-mg-xr-tablet",
     "has_details": false,
     "detail_path": null
   },
@@ -376619,7 +376504,7 @@
   },
   {
     "id": 32975,
-    "name": "Respi-D (14 mg+6.5 mg+2 mg)/5 ml Diphenhydramine + Dextromethorphan + Levomenthol Silva Pharmaceuticals Ltd.",
+    "name": "Respi-D (14 mg+6.5 mg+2 mg)/5 ml Diphenhydramine + Dextromethorphan + Levomenthol Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "(14 mg+6.5 mg+2 mg)/5 ml",
     "generic": "Respi-D",
@@ -376630,7 +376515,7 @@
     "pack_details": "",
     "extra_info": [
       "Diphenhydramine + Dextromethorphan + Levomenthol",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/32975/respi-d-14-mg-syrup",
     "has_details": false,
@@ -376638,7 +376523,7 @@
   },
   {
     "id": 32976,
-    "name": "Respi-M (100 mg+1.1 mg+14 mg)/5 ml Guaifenesin + Levomenthol + Diphenhydramine Silva Pharmaceuticals Ltd.",
+    "name": "Respi-M (100 mg+1.1 mg+14 mg)/5 ml Guaifenesin + Levomenthol + Diphenhydramine Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "(100 mg+1.1 mg+14 mg)/5 ml",
     "generic": "Respi-M",
@@ -376649,7 +376534,7 @@
     "pack_details": "",
     "extra_info": [
       "Guaifenesin + Levomenthol + Diphenhydramine",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/32976/respi-m-100-mg-syrup",
     "has_details": false,
@@ -381635,26 +381520,6 @@
       "Albion Laboratories Limited"
     ],
     "url": "https://medex.com.bd/brands/33303/albet-cl-01-1-ointment",
-    "has_details": false,
-    "detail_path": null
-  },
-  {
-    "id": 33304,
-    "name": "Albet-N 0.1%+0.5% Betamethasone + Neomycin Sulphate (Topical) Albion Laboratories Limited",
-    "dosage_form": "",
-    "strength": "",
-    "generic": "Albet-N",
-    "manufacturer": "",
-    "unit_price": null,
-    "pack_price": null,
-    "raw_price": "",
-    "pack_details": "",
-    "extra_info": [
-      "0.1%+0.5%",
-      "Betamethasone + Neomycin Sulphate (Topical)",
-      "Albion Laboratories Limited"
-    ],
-    "url": "https://medex.com.bd/brands/33304/albet-n-01-05-ointment",
     "has_details": false,
     "detail_path": null
   },
@@ -399614,7 +399479,7 @@
   },
   {
     "id": 34475,
-    "name": "Itranox 200 mg Itraconazole Silva Pharmaceuticals Ltd.",
+    "name": "Itranox 200 mg Itraconazole Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "200 mg",
     "generic": "Itranox",
@@ -399625,7 +399490,7 @@
     "pack_details": "",
     "extra_info": [
       "Itraconazole",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/34475/itranox-200-mg-tablet",
     "has_details": false,
@@ -402453,29 +402318,16 @@
     "id": 34644,
     "name": "Zyterone 250 mg Abiraterone Acetate Healthcare Pharmaceuticals Ltd.",
     "dosage_form": "",
-    "strength": "100 mg/5 ml",
-    "generic": "Zyrolin",
+    "strength": "250 mg",
+    "generic": "Zyterone",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
     "raw_price": "",
     "pack_details": "",
     "extra_info": [
-      "Linezolid",
-      "Popular Pharmaceuticals PLC.",
-      "Zyrtec",
-      "10 mg",
-      "Cetirizine Hydrochloride",
-      "Desh Pharmaceuticals Ltd.",
-      "Zyterone",
-      "250 mg",
       "Abiraterone Acetate",
-      "Healthcare Pharmaceuticals Ltd.",
-      "Zytiga",
-      "UniMed UniHealth Pharmaceuticals Ltd.",
-      "Zytix",
-      "Beacon Pharmaceuticals PLC.",
-      "500 mg"
+      "Healthcare Pharmaceuticals Ltd."
     ],
     "url": "https://medex.com.bd/brands/34644/zyterone-250-mg-tablet",
     "has_details": false,
@@ -414418,7 +414270,7 @@
   },
   {
     "id": 35342,
-    "name": "Calreef-D 500 mg+200 IU Coral Calcium + Vitamin D3 Silva Pharmaceuticals Ltd.",
+    "name": "Calreef-D 500 mg+200 IU Coral Calcium + Vitamin D3 Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "500 mg+200 IU",
     "generic": "Calreef-D",
@@ -414429,7 +414281,7 @@
     "pack_details": "",
     "extra_info": [
       "Coral Calcium + Vitamin D3",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/35342/calreef-d-500-mg-tablet",
     "has_details": false,
@@ -414437,7 +414289,7 @@
   },
   {
     "id": 35343,
-    "name": "Calreef-DX 600 mg+400 IU Coral Calcium + Vitamin D3 Silva Pharmaceuticals Ltd.",
+    "name": "Calreef-DX 600 mg+400 IU Coral Calcium + Vitamin D3 Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "600 mg+400 IU",
     "generic": "Calreef-DX",
@@ -414448,7 +414300,7 @@
     "pack_details": "",
     "extra_info": [
       "Coral Calcium + Vitamin D3",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/35343/calreef-dx-600-mg-tablet",
     "has_details": false,
@@ -414456,7 +414308,7 @@
   },
   {
     "id": 35344,
-    "name": "Gavipres (500 mg+267 mg+160 mg)/10 ml Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate Silva Pharmaceuticals Ltd.",
+    "name": "Gavipres (500 mg+267 mg+160 mg)/10 ml Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate Silva Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "(500 mg+267 mg+160 mg)/10 ml",
     "generic": "Gavipres",
@@ -414467,7 +414319,7 @@
     "pack_details": "",
     "extra_info": [
       "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
-      "Silva Pharmaceuticals Ltd."
+      "Silva Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/35344/gavipres-500-mg-oral-suspension",
     "has_details": false,
@@ -428704,25 +428556,6 @@
     "detail_path": null
   },
   {
-    "id": 36286,
-    "name": "ACM Sebionex Dermatological Bar Miscellaneous Topical Agents UniHealth Limited",
-    "dosage_form": "",
-    "strength": "",
-    "generic": "ACM Sebionex Dermatological Bar",
-    "manufacturer": "",
-    "unit_price": null,
-    "pack_price": null,
-    "raw_price": "",
-    "pack_details": "",
-    "extra_info": [
-      "Miscellaneous Topical Agents",
-      "UniHealth Limited"
-    ],
-    "url": "https://medex.com.bd/brands/36286/acm-sebionex-dermatological-bar-medicated-bar",
-    "has_details": false,
-    "detail_path": null
-  },
-  {
     "id": 36287,
     "name": "ACM Sensitelial Emollient Care Miscellaneous Topical Agents UniHealth Limited",
     "dosage_form": "",
@@ -428757,25 +428590,6 @@
       "UniHealth Limited"
     ],
     "url": "https://medex.com.bd/brands/36288/acm-sensitelial-cleansing-gel",
-    "has_details": false,
-    "detail_path": null
-  },
-  {
-    "id": 36289,
-    "name": "ACM Sensitelial Dermatological Bar Miscellaneous Topical Agents UniHealth Limited",
-    "dosage_form": "",
-    "strength": "",
-    "generic": "ACM Sensitelial Dermatological Bar",
-    "manufacturer": "",
-    "unit_price": null,
-    "pack_price": null,
-    "raw_price": "",
-    "pack_details": "",
-    "extra_info": [
-      "Miscellaneous Topical Agents",
-      "UniHealth Limited"
-    ],
-    "url": "https://medex.com.bd/brands/36289/acm-sensitelial-dermatological-bar-medicated-bar",
     "has_details": false,
     "detail_path": null
   },
@@ -436572,20 +436386,7 @@
     "pack_details": "",
     "extra_info": [
       "Linezolid",
-      "Popular Pharmaceuticals PLC.",
-      "Zyrtec",
-      "10 mg",
-      "Cetirizine Hydrochloride",
-      "Desh Pharmaceuticals Ltd.",
-      "Zyterone",
-      "250 mg",
-      "Abiraterone Acetate",
-      "Healthcare Pharmaceuticals Ltd.",
-      "Zytiga",
-      "UniMed UniHealth Pharmaceuticals Ltd.",
-      "Zytix",
-      "Beacon Pharmaceuticals PLC.",
-      "500 mg"
+      "Popular Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/36745/zyrolin-100-mg-powder-for-suspension",
     "has_details": false,
@@ -448312,29 +448113,16 @@
     "id": 37461,
     "name": "Zytix 500 mg Abiraterone Acetate Beacon Pharmaceuticals PLC.",
     "dosage_form": "",
-    "strength": "100 mg/5 ml",
-    "generic": "Zyrolin",
+    "strength": "500 mg",
+    "generic": "Zytix",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
     "raw_price": "",
     "pack_details": "",
     "extra_info": [
-      "Linezolid",
-      "Popular Pharmaceuticals PLC.",
-      "Zyrtec",
-      "10 mg",
-      "Cetirizine Hydrochloride",
-      "Desh Pharmaceuticals Ltd.",
-      "Zyterone",
-      "250 mg",
       "Abiraterone Acetate",
-      "Healthcare Pharmaceuticals Ltd.",
-      "Zytiga",
-      "UniMed UniHealth Pharmaceuticals Ltd.",
-      "Zytix",
-      "Beacon Pharmaceuticals PLC.",
-      "500 mg"
+      "Beacon Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/37461/zytix-500-mg-tablet",
     "has_details": false,
@@ -491401,25 +491189,6 @@
     "detail_path": null
   },
   {
-    "id": 40152,
-    "name": "Pulmodil 110 mcg+50 mcg Indacaterol + Glycopyrronium Popular Pharmaceuticals PLC.",
-    "dosage_form": "",
-    "strength": "110 mcg+50 mcg",
-    "generic": "Pulmodil",
-    "manufacturer": "",
-    "unit_price": null,
-    "pack_price": null,
-    "raw_price": "",
-    "pack_details": "",
-    "extra_info": [
-      "Indacaterol + Glycopyrronium",
-      "Popular Pharmaceuticals PLC."
-    ],
-    "url": "https://medex.com.bd/brands/40152/pulmodil-110-mcg-inhalation-capsule",
-    "has_details": false,
-    "detail_path": null
-  },
-  {
     "id": 40153,
     "name": "Spirocard Plus 40 mg+50 mg Furosemide + Spironolactone Popular Pharmaceuticals PLC.",
     "dosage_form": "",
@@ -492334,6 +492103,527 @@
       "Healthcare Pharmaceuticals Ltd."
     ],
     "url": "https://medex.com.bd/brands/40220/irafast-100-mg-capsule",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40221,
+    "name": "Itomove 50 mg Itopride Hydrochloride Healthcare Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "50 mg",
+    "generic": "Itomove",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Itopride Hydrochloride",
+      "Healthcare Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40221/itomove-50-mg-tablet",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40222,
+    "name": "Resmira 60 mg Resmetirom Healthcare Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "60 mg",
+    "generic": "Resmira",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Resmetirom",
+      "Healthcare Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40222/resmira-60-mg-tablet",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40223,
+    "name": "Resmira 80 mg Resmetirom Healthcare Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "80 mg",
+    "generic": "Resmira",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Resmetirom",
+      "Healthcare Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40223/resmira-80-mg-tablet",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40224,
+    "name": "Resmira 100 mg Resmetirom Healthcare Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "100 mg",
+    "generic": "Resmira",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Resmetirom",
+      "Healthcare Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40224/resmira-100-mg-tablet",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40225,
+    "name": "Zyterone 500 mg Abiraterone Acetate Healthcare Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "500 mg",
+    "generic": "Zyterone",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Abiraterone Acetate",
+      "Healthcare Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40225/zyterone-500-mg-tablet",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40226,
+    "name": "Fatcon 120 mg Orlistat Aristopharma Ltd.",
+    "dosage_form": "",
+    "strength": "120 mg",
+    "generic": "Fatcon",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Orlistat",
+      "Aristopharma Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40226/fatcon-120-mg-capsule",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40228,
+    "name": "Permiton 5%+10% Permethrin + Crotamiton OSL Pharma Limited",
+    "dosage_form": "",
+    "strength": "",
+    "generic": "Permiton",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "5%+10%",
+      "Permethrin + Crotamiton",
+      "OSL Pharma Limited"
+    ],
+    "url": "https://medex.com.bd/brands/40228/permiton-5-10-lotion",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40229,
+    "name": "Tobrin 0.3% Tobramycin (Ophthalmic) UNIDO Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "",
+    "generic": "Tobrin",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "0.3%",
+      "Tobramycin (Ophthalmic)",
+      "UNIDO Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40229/tobrin-03-eye-ointment",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40230,
+    "name": "Dorzopt 2%+0.5% Dorzolamide + Timolol UNIDO Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "",
+    "generic": "Dorzopt",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "2%+0.5%",
+      "Dorzolamide + Timolol",
+      "UNIDO Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40230/dorzopt-2-05-eye-drop",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40231,
+    "name": "Uniprost Plus 0.004%+0.5% Travoprost + Timolol Maleate UNIDO Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "",
+    "generic": "Uniprost Plus",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "0.004%+0.5%",
+      "Travoprost + Timolol Maleate",
+      "UNIDO Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40231/uniprost-plus-0004-05-eye-drop",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40232,
+    "name": "Dexdo C 0.1%+0.5% Dexamethasone + Chloramphenicol UNIDO Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "",
+    "generic": "Dexdo C",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "0.1%+0.5%",
+      "Dexamethasone + Chloramphenicol",
+      "UNIDO Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40232/dexdo-c-01-05-eye-drop",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40233,
+    "name": "Alagra 30 mg Fexofenadine Hydrochloride Alco Pharma Ltd.",
+    "dosage_form": "",
+    "strength": "30 mg",
+    "generic": "Alagra",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Fexofenadine Hydrochloride",
+      "Alco Pharma Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40233/alagra-30-mg-tablet",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40234,
+    "name": "Brolyt 4 mg Bromhexine Hydrochloride Alco Pharma Ltd.",
+    "dosage_form": "",
+    "strength": "4 mg",
+    "generic": "Brolyt",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Bromhexine Hydrochloride",
+      "Alco Pharma Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40234/brolyt-4-mg-tablet",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40235,
+    "name": "Nosomist 3% Sodium Chloride Opsonin Pharma Ltd.",
+    "dosage_form": "",
+    "strength": "",
+    "generic": "Nosomist",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "3%",
+      "Sodium Chloride",
+      "Opsonin Pharma Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40235/nosomist-3-nebuliser-solution",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40236,
+    "name": "Glycenor M 12.5 mg+500 mg Empagliflozin + Metformin Hydrochloride Popular Pharmaceuticals PLC.",
+    "dosage_form": "",
+    "strength": "12.5 mg+500 mg",
+    "generic": "Glycenor M",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Empagliflozin + Metformin Hydrochloride",
+      "Popular Pharmaceuticals PLC."
+    ],
+    "url": "https://medex.com.bd/brands/40236/glycenor-m-125-mg-tablet",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40237,
+    "name": "Glycenor M ER 10 mg+1000 mg Empagliflozin + Metformin Hydrochloride Popular Pharmaceuticals PLC.",
+    "dosage_form": "",
+    "strength": "10 mg+1000 mg",
+    "generic": "Glycenor M ER",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Empagliflozin + Metformin Hydrochloride",
+      "Popular Pharmaceuticals PLC."
+    ],
+    "url": "https://medex.com.bd/brands/40237/glycenor-m-er-10-mg-xr-tablet",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40238,
+    "name": "Glycenor M ER 25 mg+1000 mg Empagliflozin + Metformin Hydrochloride Popular Pharmaceuticals PLC.",
+    "dosage_form": "",
+    "strength": "25 mg+1000 mg",
+    "generic": "Glycenor M ER",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Empagliflozin + Metformin Hydrochloride",
+      "Popular Pharmaceuticals PLC."
+    ],
+    "url": "https://medex.com.bd/brands/40238/glycenor-m-er-25-mg-xr-tablet",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40239,
+    "name": "V-beg 75 mg Vibegron Popular Pharmaceuticals PLC.",
+    "dosage_form": "",
+    "strength": "75 mg",
+    "generic": "V-beg",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Vibegron",
+      "Popular Pharmaceuticals PLC."
+    ],
+    "url": "https://medex.com.bd/brands/40239/v-beg-75-mg-tablet",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40240,
+    "name": "Ariscon DS (500 mg+213 mg+325 mg)/10 ml Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate Aristopharma Ltd.",
+    "dosage_form": "",
+    "strength": "(500 mg+213 mg+325 mg)/10 ml",
+    "generic": "Ariscon DS",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+      "Aristopharma Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40240/ariscon-ds-500-mg-oral-suspension",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40242,
+    "name": "Mirader ER 50 mg Mirabegron Square Pharmaceuticals PLC.",
+    "dosage_form": "",
+    "strength": "50 mg",
+    "generic": "Mirader ER",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Mirabegron",
+      "Square Pharmaceuticals PLC."
+    ],
+    "url": "https://medex.com.bd/brands/40242/mirader-er-50-mg-xr-tablet",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40243,
+    "name": "Lotilan 0.25% Lotilaner Aristopharma Ltd.",
+    "dosage_form": "",
+    "strength": "",
+    "generic": "Lotilan",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "0.25%",
+      "Lotilaner",
+      "Aristopharma Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40243/lotilan-025-eye-drop",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40245,
+    "name": "Megline 500 mg Imeglimin Hydrochloride Advanced Chemical Industries PLC.",
+    "dosage_form": "",
+    "strength": "500 mg",
+    "generic": "Megline",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Imeglimin Hydrochloride",
+      "Advanced Chemical Industries PLC."
+    ],
+    "url": "https://medex.com.bd/brands/40245/megline-500-mg-tablet",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40246,
+    "name": "Avloclav ES (600 mg+42.9 mg)/5 ml Amoxicillin + Clavulanic Acid Advanced Chemical Industries PLC.",
+    "dosage_form": "",
+    "strength": "(600 mg+42.9 mg)/5 ml",
+    "generic": "Avloclav ES",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Amoxicillin + Clavulanic Acid",
+      "Advanced Chemical Industries PLC."
+    ],
+    "url": "https://medex.com.bd/brands/40246/avloclav-es-600-mg-powder-for-suspension",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40247,
+    "name": "Carisiz 1.5 mg Cariprazine UniMed UniHealth Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "1.5 mg",
+    "generic": "Carisiz",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Cariprazine",
+      "UniMed UniHealth Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40247/carisiz-15-mg-capsule",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40248,
+    "name": "Carisiz 3 mg Cariprazine UniMed UniHealth Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "3 mg",
+    "generic": "Carisiz",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Cariprazine",
+      "UniMed UniHealth Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40248/carisiz-3-mg-capsule",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40249,
+    "name": "Carisiz 4.5 mg Cariprazine UniMed UniHealth Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "4.5 mg",
+    "generic": "Carisiz",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Cariprazine",
+      "UniMed UniHealth Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40249/carisiz-45-mg-capsule",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40250,
+    "name": "Cronix 10% Crotamiton UniMed UniHealth Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "",
+    "generic": "Cronix",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "10%",
+      "Crotamiton",
+      "UniMed UniHealth Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40250/cronix-10-cream",
     "has_details": false,
     "detail_path": null
   }
