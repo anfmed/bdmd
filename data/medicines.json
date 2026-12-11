@@ -11817,6 +11817,25 @@
     "detail_path": "data/details/1130.json"
   },
   {
+    "id": 1133,
+    "name": "Atova 10 mg Atorvastatin Calcium Beximco Pharmaceuticals PLC.",
+    "dosage_form": "",
+    "strength": "10 mg",
+    "generic": "Atova",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Atorvastatin Calcium",
+      "Beximco Pharmaceuticals PLC."
+    ],
+    "url": "https://medex.com.bd/brands/1133/atova-10-mg-tablet",
+    "has_details": true,
+    "detail_path": "data/details/1133.json"
+  },
+  {
     "id": 1134,
     "name": "Atova 20 mg Atorvastatin Calcium Beximco Pharmaceuticals PLC.",
     "dosage_form": "",
@@ -114832,10 +114851,10 @@
   },
   {
     "id": 8692,
-    "name": "Simpli-3 500 mg Azithromycin Dihydrate Beacon Pharmaceuticals PLC.",
+    "name": "Avozet 500 mg Azithromycin Dihydrate Beacon Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "500 mg",
-    "generic": "Simpli-3",
+    "generic": "Avozet",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
@@ -114845,16 +114864,16 @@
       "Azithromycin Dihydrate",
       "Beacon Pharmaceuticals PLC."
     ],
-    "url": "https://medex.com.bd/brands/8692/simpli-3-500-mg-tablet",
+    "url": "https://medex.com.bd/brands/8692/avozet-500-mg-tablet",
     "has_details": false,
     "detail_path": null
   },
   {
     "id": 8693,
-    "name": "Simpli-3 200 mg/5 ml Azithromycin Dihydrate Beacon Pharmaceuticals PLC.",
+    "name": "Avozet 200 mg/5 ml Azithromycin Dihydrate Beacon Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "200 mg/5 ml",
-    "generic": "Simpli-3",
+    "generic": "Avozet",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
@@ -114864,16 +114883,16 @@
       "Azithromycin Dihydrate",
       "Beacon Pharmaceuticals PLC."
     ],
-    "url": "https://medex.com.bd/brands/8693/simpli-3-200-mg-powder-for-suspension",
+    "url": "https://medex.com.bd/brands/8693/avozet-200-mg-powder-for-suspension",
     "has_details": false,
     "detail_path": null
   },
   {
     "id": 8694,
-    "name": "Simpli-3 500 mg/vial Azithromycin Dihydrate Beacon Pharmaceuticals PLC.",
+    "name": "Avozet 500 mg/vial Azithromycin Dihydrate Beacon Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "500 mg/vial",
-    "generic": "Simpli-3",
+    "generic": "Avozet",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
@@ -114883,7 +114902,7 @@
       "Azithromycin Dihydrate",
       "Beacon Pharmaceuticals PLC."
     ],
-    "url": "https://medex.com.bd/brands/8694/simpli-3-500-mg-iv-infusion",
+    "url": "https://medex.com.bd/brands/8694/avozet-500-mg-iv-infusion",
     "has_details": false,
     "detail_path": null
   },
@@ -159258,16 +159277,29 @@
     "id": 12005,
     "name": "Zyrtec 10 mg Cetirizine Hydrochloride Desh Pharmaceuticals Ltd.",
     "dosage_form": "",
-    "strength": "10 mg",
-    "generic": "Zyrtec",
+    "strength": "100 mg/5 ml",
+    "generic": "Zyrolin",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
     "raw_price": "",
     "pack_details": "",
     "extra_info": [
+      "Linezolid",
+      "Popular Pharmaceuticals PLC.",
+      "Zyrtec",
+      "10 mg",
       "Cetirizine Hydrochloride",
-      "Desh Pharmaceuticals Ltd."
+      "Desh Pharmaceuticals Ltd.",
+      "Zyterone",
+      "250 mg",
+      "Abiraterone Acetate",
+      "Healthcare Pharmaceuticals Ltd.",
+      "500 mg",
+      "Zytiga",
+      "UniMed UniHealth Pharmaceuticals Ltd.",
+      "Zytix",
+      "Beacon Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/12005/zyrtec-10-mg-tablet",
     "has_details": false,
@@ -183593,25 +183625,6 @@
     "detail_path": null
   },
   {
-    "id": 13812,
-    "name": "Orabex 5 mg+2 mg+2 mg+20 mg Vitamin B complex Jayson Pharmaceutical Ltd.",
-    "dosage_form": "",
-    "strength": "5 mg+2 mg+2 mg+20 mg",
-    "generic": "Orabex",
-    "manufacturer": "",
-    "unit_price": null,
-    "pack_price": null,
-    "raw_price": "",
-    "pack_details": "",
-    "extra_info": [
-      "Vitamin B complex",
-      "Jayson Pharmaceutical Ltd."
-    ],
-    "url": "https://medex.com.bd/brands/13812/orabex-5-mg-capsule",
-    "has_details": false,
-    "detail_path": null
-  },
-  {
     "id": 13813,
     "name": "Orabex 5 mg+2 mg+2 mg+20 mg Vitamin B complex Jayson Pharmaceutical Ltd.",
     "dosage_form": "",
@@ -189670,25 +189683,6 @@
       "Biopharma Limited"
     ],
     "url": "https://medex.com.bd/brands/14319/orthocal-500-mg-tablet",
-    "has_details": false,
-    "detail_path": null
-  },
-  {
-    "id": 14320,
-    "name": "Oscal 500 mg Calcium Carbonate UniMed UniHealth Pharmaceuticals Ltd.",
-    "dosage_form": "",
-    "strength": "500 mg",
-    "generic": "Oscal",
-    "manufacturer": "",
-    "unit_price": null,
-    "pack_price": null,
-    "raw_price": "",
-    "pack_details": "",
-    "extra_info": [
-      "Calcium Carbonate",
-      "UniMed UniHealth Pharmaceuticals Ltd."
-    ],
-    "url": "https://medex.com.bd/brands/14320/oscal-500-mg-tablet",
     "has_details": false,
     "detail_path": null
   },
@@ -201464,7 +201458,7 @@
   },
   {
     "id": 15253,
-    "name": "TTvax 40 IU/0.5 ml Adsorbed tetanus vaccine Popular Pharmaceuticals PLC.",
+    "name": "TTvax 40 IU/0.5 ml Adsorbed Tetanus Toxoid Vaccine Popular Pharmaceuticals PLC.",
     "dosage_form": "",
     "strength": "40 IU/0.5 ml",
     "generic": "TTvax",
@@ -201474,7 +201468,7 @@
     "raw_price": "",
     "pack_details": "",
     "extra_info": [
-      "Adsorbed tetanus vaccine",
+      "Adsorbed Tetanus Toxoid Vaccine",
       "Popular Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/15253/ttvax-40-iu-im-injection",
@@ -201483,7 +201477,7 @@
   },
   {
     "id": 15254,
-    "name": "Vaxitet 40 IU/0.5 ml Adsorbed tetanus vaccine Incepta Pharmaceuticals Ltd.",
+    "name": "Vaxitet 40 IU/0.5 ml Adsorbed Tetanus Toxoid Vaccine Incepta Pharmaceuticals Ltd.",
     "dosage_form": "",
     "strength": "40 IU/0.5 ml",
     "generic": "Vaxitet",
@@ -201493,7 +201487,7 @@
     "raw_price": "",
     "pack_details": "",
     "extra_info": [
-      "Adsorbed tetanus vaccine",
+      "Adsorbed Tetanus Toxoid Vaccine",
       "Incepta Pharmaceuticals Ltd."
     ],
     "url": "https://medex.com.bd/brands/15254/vaxitet-40-iu-im-injection",
@@ -225173,15 +225167,28 @@
     "id": 17270,
     "name": "Zytix 250 mg Abiraterone Acetate Beacon Pharmaceuticals PLC.",
     "dosage_form": "",
-    "strength": "250 mg",
-    "generic": "Zytix",
+    "strength": "100 mg/5 ml",
+    "generic": "Zyrolin",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
     "raw_price": "",
     "pack_details": "",
     "extra_info": [
+      "Linezolid",
+      "Popular Pharmaceuticals PLC.",
+      "Zyrtec",
+      "10 mg",
+      "Cetirizine Hydrochloride",
+      "Desh Pharmaceuticals Ltd.",
+      "Zyterone",
+      "250 mg",
       "Abiraterone Acetate",
+      "Healthcare Pharmaceuticals Ltd.",
+      "500 mg",
+      "Zytiga",
+      "UniMed UniHealth Pharmaceuticals Ltd.",
+      "Zytix",
       "Beacon Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/17270/zytix-250-mg-tablet",
@@ -276453,44 +276460,6 @@
     "detail_path": null
   },
   {
-    "id": 26183,
-    "name": "D-Balance 20000 IU Cholecalciferol [Vitamin D3] Square Pharmaceuticals PLC.",
-    "dosage_form": "",
-    "strength": "20000 IU",
-    "generic": "D-Balance",
-    "manufacturer": "",
-    "unit_price": null,
-    "pack_price": null,
-    "raw_price": "",
-    "pack_details": "",
-    "extra_info": [
-      "Cholecalciferol [Vitamin D3]",
-      "Square Pharmaceuticals PLC."
-    ],
-    "url": "https://medex.com.bd/brands/26183/d-balance-20000-iu-capsule",
-    "has_details": false,
-    "detail_path": null
-  },
-  {
-    "id": 26184,
-    "name": "D-Balance 40000 IU Cholecalciferol [Vitamin D3] Square Pharmaceuticals PLC.",
-    "dosage_form": "",
-    "strength": "40000 IU",
-    "generic": "D-Balance",
-    "manufacturer": "",
-    "unit_price": null,
-    "pack_price": null,
-    "raw_price": "",
-    "pack_details": "",
-    "extra_info": [
-      "Cholecalciferol [Vitamin D3]",
-      "Square Pharmaceuticals PLC."
-    ],
-    "url": "https://medex.com.bd/brands/26184/d-balance-40000-iu-capsule",
-    "has_details": false,
-    "detail_path": null
-  },
-  {
     "id": 26185,
     "name": "D-Balance 2000 IU Cholecalciferol [Vitamin D3] Square Pharmaceuticals PLC.",
     "dosage_form": "",
@@ -296452,6 +296421,25 @@
     "detail_path": null
   },
   {
+    "id": 27502,
+    "name": "D-Balance 50000 IU Cholecalciferol [Vitamin D3] Square Pharmaceuticals PLC.",
+    "dosage_form": "",
+    "strength": "50000 IU",
+    "generic": "D-Balance",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Cholecalciferol [Vitamin D3]",
+      "Square Pharmaceuticals PLC."
+    ],
+    "url": "https://medex.com.bd/brands/27502/d-balance-50000-iu-capsule",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
     "id": 27503,
     "name": "Elorim 13.9% Eflornithine Hydrochloride Square Pharmaceuticals PLC.",
     "dosage_form": "",
@@ -308773,16 +308761,29 @@
     "id": 28309,
     "name": "Zytiga 250 mg Abiraterone Acetate UniMed UniHealth Pharmaceuticals Ltd.",
     "dosage_form": "",
-    "strength": "250 mg",
-    "generic": "Zytiga",
+    "strength": "100 mg/5 ml",
+    "generic": "Zyrolin",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
     "raw_price": "",
     "pack_details": "",
     "extra_info": [
+      "Linezolid",
+      "Popular Pharmaceuticals PLC.",
+      "Zyrtec",
+      "10 mg",
+      "Cetirizine Hydrochloride",
+      "Desh Pharmaceuticals Ltd.",
+      "Zyterone",
+      "250 mg",
       "Abiraterone Acetate",
-      "UniMed UniHealth Pharmaceuticals Ltd."
+      "Healthcare Pharmaceuticals Ltd.",
+      "500 mg",
+      "Zytiga",
+      "UniMed UniHealth Pharmaceuticals Ltd.",
+      "Zytix",
+      "Beacon Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/28309/zytiga-250-mg-tablet",
     "has_details": false,
@@ -309478,10 +309479,10 @@
   },
   {
     "id": 28352,
-    "name": "Vaxigrip Tetra 0.5 ml/pre-filled syringe Inactivated Influenza Vaccine Synovia Pharma PLC.",
+    "name": "Vaxigrip 0.5 ml/pre-filled syringe Inactivated Influenza Vaccine Synovia Pharma PLC.",
     "dosage_form": "",
     "strength": "0.5 ml/pre-filled syringe",
-    "generic": "Vaxigrip Tetra",
+    "generic": "Vaxigrip",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
@@ -309491,7 +309492,7 @@
       "Inactivated Influenza Vaccine",
       "Synovia Pharma PLC."
     ],
-    "url": "https://medex.com.bd/brands/28352/vaxigrip-tetra-05-ml-im-injection",
+    "url": "https://medex.com.bd/brands/28352/vaxigrip-05-ml-im-injection",
     "has_details": false,
     "detail_path": null
   },
@@ -344460,26 +344461,6 @@
       "Beximco Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/30681/spulyt-8-mg-tablet",
-    "has_details": false,
-    "detail_path": null
-  },
-  {
-    "id": 30682,
-    "name": "Ultracaine 0.25% Bupivacaine Hydrochloride Jayson Pharmaceutical Ltd.",
-    "dosage_form": "",
-    "strength": "",
-    "generic": "Ultracaine",
-    "manufacturer": "",
-    "unit_price": null,
-    "pack_price": null,
-    "raw_price": "",
-    "pack_details": "",
-    "extra_info": [
-      "0.25%",
-      "Bupivacaine Hydrochloride",
-      "Jayson Pharmaceutical Ltd."
-    ],
-    "url": "https://medex.com.bd/brands/30682/ultracaine-025-injection",
     "has_details": false,
     "detail_path": null
   },
@@ -381524,6 +381505,26 @@
     "detail_path": null
   },
   {
+    "id": 33304,
+    "name": "Albet-N 0.1%+0.5% Betamethasone + Neomycin Sulphate (Topical) Albion Laboratories Limited",
+    "dosage_form": "",
+    "strength": "",
+    "generic": "Albet-N",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "0.1%+0.5%",
+      "Betamethasone + Neomycin Sulphate (Topical)",
+      "Albion Laboratories Limited"
+    ],
+    "url": "https://medex.com.bd/brands/33304/albet-n-01-05-ointment",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
     "id": 33305,
     "name": "Albet-N 0.1%+0.5% Betamethasone + Neomycin Sulphate (Topical) Albion Laboratories Limited",
     "dosage_form": "",
@@ -402318,16 +402319,29 @@
     "id": 34644,
     "name": "Zyterone 250 mg Abiraterone Acetate Healthcare Pharmaceuticals Ltd.",
     "dosage_form": "",
-    "strength": "250 mg",
-    "generic": "Zyterone",
+    "strength": "100 mg/5 ml",
+    "generic": "Zyrolin",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
     "raw_price": "",
     "pack_details": "",
     "extra_info": [
+      "Linezolid",
+      "Popular Pharmaceuticals PLC.",
+      "Zyrtec",
+      "10 mg",
+      "Cetirizine Hydrochloride",
+      "Desh Pharmaceuticals Ltd.",
+      "Zyterone",
+      "250 mg",
       "Abiraterone Acetate",
-      "Healthcare Pharmaceuticals Ltd."
+      "Healthcare Pharmaceuticals Ltd.",
+      "500 mg",
+      "Zytiga",
+      "UniMed UniHealth Pharmaceuticals Ltd.",
+      "Zytix",
+      "Beacon Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/34644/zyterone-250-mg-tablet",
     "has_details": false,
@@ -436386,7 +436400,20 @@
     "pack_details": "",
     "extra_info": [
       "Linezolid",
-      "Popular Pharmaceuticals PLC."
+      "Popular Pharmaceuticals PLC.",
+      "Zyrtec",
+      "10 mg",
+      "Cetirizine Hydrochloride",
+      "Desh Pharmaceuticals Ltd.",
+      "Zyterone",
+      "250 mg",
+      "Abiraterone Acetate",
+      "Healthcare Pharmaceuticals Ltd.",
+      "500 mg",
+      "Zytiga",
+      "UniMed UniHealth Pharmaceuticals Ltd.",
+      "Zytix",
+      "Beacon Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/36745/zyrolin-100-mg-powder-for-suspension",
     "has_details": false,
@@ -448113,15 +448140,28 @@
     "id": 37461,
     "name": "Zytix 500 mg Abiraterone Acetate Beacon Pharmaceuticals PLC.",
     "dosage_form": "",
-    "strength": "500 mg",
-    "generic": "Zytix",
+    "strength": "100 mg/5 ml",
+    "generic": "Zyrolin",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
     "raw_price": "",
     "pack_details": "",
     "extra_info": [
+      "Linezolid",
+      "Popular Pharmaceuticals PLC.",
+      "Zyrtec",
+      "10 mg",
+      "Cetirizine Hydrochloride",
+      "Desh Pharmaceuticals Ltd.",
+      "Zyterone",
+      "250 mg",
       "Abiraterone Acetate",
+      "Healthcare Pharmaceuticals Ltd.",
+      "500 mg",
+      "Zytiga",
+      "UniMed UniHealth Pharmaceuticals Ltd.",
+      "Zytix",
       "Beacon Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/37461/zytix-500-mg-tablet",
@@ -492186,16 +492226,29 @@
     "id": 40225,
     "name": "Zyterone 500 mg Abiraterone Acetate Healthcare Pharmaceuticals Ltd.",
     "dosage_form": "",
-    "strength": "500 mg",
-    "generic": "Zyterone",
+    "strength": "100 mg/5 ml",
+    "generic": "Zyrolin",
     "manufacturer": "",
     "unit_price": null,
     "pack_price": null,
     "raw_price": "",
     "pack_details": "",
     "extra_info": [
+      "Linezolid",
+      "Popular Pharmaceuticals PLC.",
+      "Zyrtec",
+      "10 mg",
+      "Cetirizine Hydrochloride",
+      "Desh Pharmaceuticals Ltd.",
+      "Zyterone",
+      "250 mg",
       "Abiraterone Acetate",
-      "Healthcare Pharmaceuticals Ltd."
+      "Healthcare Pharmaceuticals Ltd.",
+      "500 mg",
+      "Zytiga",
+      "UniMed UniHealth Pharmaceuticals Ltd.",
+      "Zytix",
+      "Beacon Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/40225/zyterone-500-mg-tablet",
     "has_details": false,
@@ -492624,6 +492677,273 @@
       "UniMed UniHealth Pharmaceuticals Ltd."
     ],
     "url": "https://medex.com.bd/brands/40250/cronix-10-cream",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40251,
+    "name": "Itracare 50 mg/5 ml Itraconazole Delta Pharma PLC.",
+    "dosage_form": "",
+    "strength": "50 mg/5 ml",
+    "generic": "Itracare",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Itraconazole",
+      "Delta Pharma PLC."
+    ],
+    "url": "https://medex.com.bd/brands/40251/itracare-50-mg-oral-solution",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40252,
+    "name": "Xylospray 10 mg/spray Lidocaine Hydrochloride (Spray) UniMed UniHealth Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "10 mg/spray",
+    "generic": "Xylospray",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Lidocaine Hydrochloride (Spray)",
+      "UniMed UniHealth Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40252/xylospray-10-mg-topical-spray",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40254,
+    "name": "Zoline 100 mg/5 ml Linezolid The IBN SINA Pharmaceutical PLC.",
+    "dosage_form": "",
+    "strength": "100 mg/5 ml",
+    "generic": "Zoline",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Linezolid",
+      "The IBN SINA Pharmaceutical PLC."
+    ],
+    "url": "https://medex.com.bd/brands/40254/zoline-100-mg-powder-for-suspension",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40255,
+    "name": "Teta-Fix 40 IU/0.5 ml Adsorbed Tetanus Toxoid Vaccine Healthcare Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "40 IU/0.5 ml",
+    "generic": "Teta-Fix",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Adsorbed Tetanus Toxoid Vaccine",
+      "Healthcare Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40255/teta-fix-40-iu-im-injection",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40256,
+    "name": "Itramart SB 65 mg Itraconazole Desh Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "65 mg",
+    "generic": "Itramart SB",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Itraconazole",
+      "Desh Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40256/itramart-sb-65-mg-capsule",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40257,
+    "name": "Itramart 100 mg Itraconazole Desh Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "100 mg",
+    "generic": "Itramart",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Itraconazole",
+      "Desh Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40257/itramart-100-mg-capsule",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40258,
+    "name": "Tetmoheal 25% w/w Monosulfiram Desh Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "",
+    "generic": "Tetmoheal",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "25% w/w",
+      "Monosulfiram",
+      "Desh Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40258/tetmoheal-25-w-solution",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40259,
+    "name": "Dezco 6 mg/5 ml Deflazacort Drug International Ltd.",
+    "dosage_form": "",
+    "strength": "6 mg/5 ml",
+    "generic": "Dezco",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Deflazacort",
+      "Drug International Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40259/dezco-6-mg-oral-suspension",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40260,
+    "name": "Levetam 500 mg/5 ml Levetiracetam Eskayef Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "500 mg/5 ml",
+    "generic": "Levetam",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Levetiracetam",
+      "Eskayef Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40260/levetam-500-mg-oral-solution",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40261,
+    "name": "OVA-R 300 IU/vial Recombinant Follicle Stimulating Hormone (rFSH) Ziska Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "300 IU/vial",
+    "generic": "OVA-R",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Recombinant Follicle Stimulating Hormone (rFSH)",
+      "Ziska Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40261/ova-r-300-iu-sc-injection",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40262,
+    "name": "OVA-R 75 IU/vial Recombinant Follicle Stimulating Hormone (rFSH) Ziska Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "75 IU/vial",
+    "generic": "OVA-R",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Recombinant Follicle Stimulating Hormone (rFSH)",
+      "Ziska Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40262/ova-r-75-iu-sc-injection",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40263,
+    "name": "Mounvia 7.5 mg/0.5 ml Tirzepatide Synovia Pharma PLC.",
+    "dosage_form": "",
+    "strength": "7.5 mg/0.5 ml",
+    "generic": "Mounvia",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Tirzepatide",
+      "Synovia Pharma PLC."
+    ],
+    "url": "https://medex.com.bd/brands/40263/mounvia-75-mg-sc-injection",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40264,
+    "name": "Parkilev 250 mg+25 mg Levodopa + Carbidopa Synovia Pharma PLC.",
+    "dosage_form": "",
+    "strength": "250 mg+25 mg",
+    "generic": "Parkilev",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Levodopa + Carbidopa",
+      "Synovia Pharma PLC."
+    ],
+    "url": "https://medex.com.bd/brands/40264/parkilev-250-mg-tablet",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40265,
+    "name": "Parkilev 100 mg+10 mg Levodopa + Carbidopa Synovia Pharma PLC.",
+    "dosage_form": "",
+    "strength": "100 mg+10 mg",
+    "generic": "Parkilev",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Levodopa + Carbidopa",
+      "Synovia Pharma PLC."
+    ],
+    "url": "https://medex.com.bd/brands/40265/parkilev-100-mg-tablet",
     "has_details": false,
     "detail_path": null
   }
