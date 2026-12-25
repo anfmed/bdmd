@@ -121692,25 +121692,6 @@
     "detail_path": null
   },
   {
-    "id": 9215,
-    "name": "Cipronor 250 mg/5 ml Ciprofloxacin Novelta Bestway Pharma Ltd.",
-    "dosage_form": "",
-    "strength": "250 mg/5 ml",
-    "generic": "Cipronor",
-    "manufacturer": "",
-    "unit_price": null,
-    "pack_price": null,
-    "raw_price": "",
-    "pack_details": "",
-    "extra_info": [
-      "Ciprofloxacin",
-      "Novelta Bestway Pharma Ltd."
-    ],
-    "url": "https://medex.com.bd/brands/9215/cipronor-250-mg-powder-for-suspension",
-    "has_details": false,
-    "detail_path": null
-  },
-  {
     "id": 9216,
     "name": "Cipro-S 500 mg Ciprofloxacin Seema Pharmaceuticals Ltd.",
     "dosage_form": "",
@@ -276430,6 +276411,25 @@
       "Square Pharmaceuticals PLC."
     ],
     "url": "https://medex.com.bd/brands/26183/d-balance-20000-iu-capsule",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 26184,
+    "name": "D-Balance 40000 IU Cholecalciferol [Vitamin D3] Square Pharmaceuticals PLC.",
+    "dosage_form": "",
+    "strength": "40000 IU",
+    "generic": "D-Balance",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Cholecalciferol [Vitamin D3]",
+      "Square Pharmaceuticals PLC."
+    ],
+    "url": "https://medex.com.bd/brands/26184/d-balance-40000-iu-capsule",
     "has_details": false,
     "detail_path": null
   },
@@ -492911,6 +492911,276 @@
       "Advanced Chemical Industries PLC."
     ],
     "url": "https://medex.com.bd/brands/40269/doximar-cr-400-mg-cr-tablet",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40270,
+    "name": "Tobrin-D 0.1%+0.3% Dexamethasone + Tobramycin UNIDO Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "",
+    "generic": "Tobrin-D",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "0.1%+0.3%",
+      "Dexamethasone + Tobramycin",
+      "UNIDO Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40270/tobrin-d-01-03-ophthalmic-suspension",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40271,
+    "name": "Capixa 500 mg Capecitabine Opsonin Pharma Ltd.",
+    "dosage_form": "",
+    "strength": "500 mg",
+    "generic": "Capixa",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Capecitabine",
+      "Opsonin Pharma Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40271/capixa-500-mg-tablet",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40272,
+    "name": "Improvent (2.5 mg+500 mcg)/3 ml Salbutamol + Ipratropium (Solution for inhalation) Opsonin Pharma Ltd.",
+    "dosage_form": "",
+    "strength": "(2.5 mg+500 mcg)/3 ml",
+    "generic": "Improvent",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Salbutamol + Ipratropium (Solution for inhalation)",
+      "Opsonin Pharma Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40272/improvent-25-mg-nebuliser-solution",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40273,
+    "name": "Osedan 4 mg/5 ml Ondansetron Euro Pharma Ltd.",
+    "dosage_form": "",
+    "strength": "4 mg/5 ml",
+    "generic": "Osedan",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Ondansetron",
+      "Euro Pharma Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40273/osedan-4-mg-oral-solution",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40274,
+    "name": "Spinoset 0.9% w/w Spinosad Euro Pharma Ltd.",
+    "dosage_form": "",
+    "strength": "",
+    "generic": "Spinoset",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "0.9% w/w",
+      "Spinosad",
+      "Euro Pharma Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40274/spinoset-09-w-topical-suspension",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40279,
+    "name": "Upada XR 15 mg Upadacitinib One Pharma Ltd.",
+    "dosage_form": "",
+    "strength": "15 mg",
+    "generic": "Upada XR",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Upadacitinib",
+      "One Pharma Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40279/upada-xr-15-mg-xr-tablet",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40280,
+    "name": "Batib 2 mg Baricitinib One Pharma Ltd.",
+    "dosage_form": "",
+    "strength": "2 mg",
+    "generic": "Batib",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Baricitinib",
+      "One Pharma Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40280/batib-2-mg-tablet",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40281,
+    "name": "Batib 4 mg Baricitinib One Pharma Ltd.",
+    "dosage_form": "",
+    "strength": "4 mg",
+    "generic": "Batib",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Baricitinib",
+      "One Pharma Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40281/batib-4-mg-tablet",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40282,
+    "name": "Deucitin 6 mg Deucravacitinib One Pharma Ltd.",
+    "dosage_form": "",
+    "strength": "6 mg",
+    "generic": "Deucitin",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Deucravacitinib",
+      "One Pharma Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40282/deucitin-6-mg-tablet",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40283,
+    "name": "Ismonib 80 mg Osimertinib One Pharma Ltd.",
+    "dosage_form": "",
+    "strength": "80 mg",
+    "generic": "Ismonib",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Osimertinib",
+      "One Pharma Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40283/ismonib-80-mg-tablet",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40284,
+    "name": "Totinib XR 11 mg Tofacitinib One Pharma Ltd.",
+    "dosage_form": "",
+    "strength": "11 mg",
+    "generic": "Totinib XR",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Tofacitinib",
+      "One Pharma Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40284/totinib-xr-11-mg-xr-tablet",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40285,
+    "name": "Unimol GFS 0.5% Timolol Maleate UNIDO Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "",
+    "generic": "Unimol GFS",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "0.5%",
+      "Timolol Maleate",
+      "UNIDO Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40285/unimol-gfs-05-eye-drop",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40286,
+    "name": "Vasepa 1 gm Icosapent Ethyl Eskayef Pharmaceuticals Ltd.",
+    "dosage_form": "",
+    "strength": "",
+    "generic": "Vasepa",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "1 gm",
+      "Icosapent Ethyl",
+      "Eskayef Pharmaceuticals Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40286/vasepa-1-gm-capsule",
+    "has_details": false,
+    "detail_path": null
+  },
+  {
+    "id": 40287,
+    "name": "Totinib 5 mg Tofacitinib One Pharma Ltd.",
+    "dosage_form": "",
+    "strength": "5 mg",
+    "generic": "Totinib",
+    "manufacturer": "",
+    "unit_price": null,
+    "pack_price": null,
+    "raw_price": "",
+    "pack_details": "",
+    "extra_info": [
+      "Tofacitinib",
+      "One Pharma Ltd."
+    ],
+    "url": "https://medex.com.bd/brands/40287/totinib-5-mg-tablet",
     "has_details": false,
     "detail_path": null
   }
